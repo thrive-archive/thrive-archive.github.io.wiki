@@ -1,6 +1,6 @@
 <p align="center"><img src="https://github.com/thrive-archive/thrive-archive.github.io/blob/f99b7d4a5aab1e58781a34b8180e2894789788bb/thrive_inland_socal_logo_full_color_rgb_300px_w_300ppi.png" width="200"></p>
 
-<p align="center"><h1>Thrive Inland SoCal Archive</h1></p>
+<h1 align="center">Thrive Inland SoCal Archive</h1>
 
 Thank you for accessing the Thrive Inland SoCal Archive! In this archive, you will find various materials used as part of the [Thrive Inland SoCal](https://www.thriveinlandsocal.org/) project.
 
