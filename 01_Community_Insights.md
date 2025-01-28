@@ -10,7 +10,7 @@
 ### **Tools & Templates**
 - **Surveys**
    - 2023 Community Surveys
-      - Community Survey Questions
+      - [Community Survey Questions](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Community-Survey-Questions)
 - **Community Insights - Phase 2 survey (Feb-Mar 2024)**
      - Paper Copy - (Spanish) Phase 2 Community Insights Survey
      - Paper Copy - (English) Phase 2 Community Insights Survey
