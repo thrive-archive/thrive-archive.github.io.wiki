@@ -23,35 +23,35 @@
 - [Building & Attracting New Sectors.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Career%20Pathways/Building%20%26%20Attracting%20New%20Sectors.PNG)
 - [Green Jobs.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Career%20Pathways/Green%20Jobs.PNG)
 ### Education & Training Access
-- Investment in Education 01.PNG
-- Investment in Education 02.PNG
-- Investment in Education 03.PNG
-- Training Opportunities 01.PNG
-- Training Opportunities 02.PNG
-- Existing Successful Programs.PNG
-- Training Collaborations.PNG
-- Solution Company-Sponsored Trainings.PNG
-- Solution State Sponsored Free Trainings.PNG
-- Cost of Education & Training.PNG
+- [Investment in Education 01.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Education%20%26%20Training%20Access/Investment%20in%20Education%2001.PNG)
+- [Investment in Education 02.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Education%20%26%20Training%20Access/Investment%20in%20Education%2002.PNG)
+- [Investment in Education 03.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Education%20%26%20Training%20Access/Investment%20in%20Education%2003.PNG)
+- [Training Opportunities 01.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Education%20%26%20Training%20Access/Training%20Opportunities%2001.PNG)
+- [Training Opportunities 02.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Education%20%26%20Training%20Access/Training%20Opportunities%2002.PNG)
+- [Existing Successful Programs.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Education%20%26%20Training%20Access/Existing%20Successful%20Programs.PNG)
+- [Training Collaborations.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Education%20%26%20Training%20Access/Training%20Collaborations.PNG)
+- [Solution Company-Sponsored Trainings.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Education%20%26%20Training%20Access/Solution%20Company-Sponsored%20Trainings.PNG)
+- [Solution State Sponsored Free Trainings.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Education%20%26%20Training%20Access/Solution%20State%20Sponsored%20Free%20Trainings.PNG)
+- [Cost of Education & Training.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Education%20%26%20Training%20Access/Cost%20of%20Education%20%26%20Training.PNG)
 ### Technology Access
-- Technology for Job Search.PNG
-- Improve Infrastructure.PNG
-- Tech Education.PNG
-- Tech Innovation.PNG
+- [Technology for Job Search.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Technology%20Access/Technology%20for%20Job%20Search.PNG)
+- [Improve Infrastructure.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Technology%20Access/Improve%20Infrastructure.PNG)
+- [Tech Education.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Technology%20Access/Tech%20Education.PNG)
+- [Tech Innovation.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Technology%20Access/Tech%20Innovation.PNG)
 ### Employee-Sponsored Housing
-- Need for Affordable Housing - Out of Scope of Employer Led Housing.PNG
-- Solution.PNG
-- Homeless Services.PNG
-- Need for more Housing - Out of Scope for Employer Led Housing.PNG
+- [Need for Affordable Housing - Out of Scope of Employer Led Housing.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Employee-Sponsored%20Housing/Need%20for%20Affordable%20Housing%20-%20Out%20of%20Scope%20of%20Employer%20Led%20Housing.PNG)
+- [Solution.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Employee-Sponsored%20Housing/Solution.PNG)
+- [Homeless Services.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Employee-Sponsored%20Housing/Homeless%20Services.PNG)
+- [Need for more Housing - Out of Scope for Employer Led Housing.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Employee-Sponsored%20Housing/Need%20for%20more%20Housing%20-%20Out%20of%20Scope%20for%20Employer%20Led%20Housing.PNG)
 ### Entrepreneurship
-- Policies to Enhance Entrepreneurship.PNG
-- Enterprise Incubators.PNG
-- Invest in Small Businesses.PNG
-- Increase Number of Small Businesses.PNG
-- Entrepreneurial Education Programs & Training.PNG
+- [Policies to Enhance Entrepreneurship.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Entrepreneurship/Policies%20to%20Enhance%20Entrepreneurship.PNG)
+- [Enterprise Incubators.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Entrepreneurship/Enterprise%20Incubators.PNG)
+- [Invest in Small Businesses.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Entrepreneurship/Invest%20in%20Small%20Businesses.PNG)
+- [Increase Number of Small Businesses.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Entrepreneurship/Increase%20Number%20of%20Small%20Businesses.PNG)
+- [Entrepreneurial Education Programs & Training.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Entrepreneurship/Entrepreneurial%20Education%20Programs%20%26%20Training.PNG)
 ### Childcare Access
-- Funding for Essential Services.PNG
-- High Childcare Costs.PNG
+- [Funding for Essential Services.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Childcare%20Access/Funding%20for%20Essential%20Services.PNG)
+- [High Childcare Costs.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Childcare%20Access/High%20Childcare%20Costs.PNG)
 ### Transportation
 - Public Transportation Cost Assistance and Improvement.PNG
 - Access to Public Transportation.PNG
