@@ -1,9 +1,3 @@
----
-layout: post
-title: West End SRT Reviewer Group - FEEDBACK ON DRAFT REGIONAL ECONOMIC PLAN
-permalink: /02-cerf-regional-summary/srt-strategy-feedback/wsb.html
----
-
 CJF Thrive Inland SoCal, Phase 2 Strategy Development
 
 # West End SRT Reviewer Group: FEEDBACK ON DRAFT REGIONAL ECONOMIC PLAN
