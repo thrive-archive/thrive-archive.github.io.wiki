@@ -1,9 +1,3 @@
----
-layout: post
-title: Greater Riverside Strategy Feedback Session Summary
-permalink: /02-cerf-regional-summary/srt-strategy-feedback/gr.html
----
-
 # **Greater Riverside Strategy Feedback Session Summary**
 
 ## **Summary of Key Points**
