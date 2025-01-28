@@ -26,27 +26,27 @@
 - [Example of USDA soil survey web data.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CSE/Data/Example%20of%20USDA%20soil%20survey%20web%20data.pdf)
 
 ### MHDV GHG Estimates
-- MHDV_GHG_Notes.docx
-- EMFAC fleet.xlsx
+- [MHDV_GHG_Notes.docx](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CSE/MHDV%20GHG%20Estimates/MHDV_GHG_Notes.pdf)
+- [EMFAC fleet.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CSE/MHDV%20GHG%20Estimates/EMFAC%20fleet.xlsx)
 
 ### CSE Research Deliverables May 2024
-- Assessing Climate, Energy, and Environmental Impacts.docx
-- Summary of Research Components.docx
+- [Assessing Climate, Energy, and Environmental Impacts.docx](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CSE/CSE%20Research%20Deliverables%20May%202024/Assessing%20Climate%2C%20Energy%2C%20and%20Environmental%20Impacts.pdf)
+- [Summary of Research Components.docx](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CSE/CSE%20Research%20Deliverables%20May%202024/Summary%20of%20Research%20Components.docx)
 - **Logistics Industry**
-    - Logistics Industry Emissions
+    - [Logistics Industry Emissions](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CSE/CSE%20Research%20Deliverables%20May%202024/Logistics%20Industry/Logistics%20Industry%20Emissions.docx)
 - **Impact of Growth Strategies**
-    - Growth strategy climate and environmental impacts.xlsx
+    - [Growth strategy climate and environmental impacts.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CSE/CSE%20Research%20Deliverables%20May%202024/Impact%20of%20Growth%20Strategies/Growth%20strategy%20climate%20and%20environmental%20impacts.xlsx)
     - Growth strategies climate impacts
-    - CERF_Climate Mitigation Efforts_draft.xlsx
+    - [CERF_Climate Mitigation Efforts_draft.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CSE/CSE%20Research%20Deliverables%20May%202024/Impact%20of%20Growth%20Strategies/Growth%20strategy%20climate%20and%20environmental%20impacts.xlsx)
 
 ## 2. Executive Summary
-- Thrive-CA Jobs First Executive Summary.pdf
+- [Thrive-CA Jobs First Executive Summary.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/2.%20Executive%20Summary/Thrive-CA%20Jobs%20First%20Executive%20Summary.pdf)
     
 ## 3. Project Management
 ### CERF Core Documents
-- Original CERF SFP_Requirements_Defns.pdf
+- [Original CERF SFP_Requirements_Defns.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/CERF%20Core%20Documents/Original%20CERF%20SFP_Requirements_Defns.pdf)
 - CERF Catalyst PreDevelopment
-- Combined Table CERF PY 22-24 ExA Proposal Narrative Combined.pdf
+- [Combined Table CERF PY 22-24 ExA Proposal Narrative Combined.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/CERF%20Core%20Documents/Combined%20Table%20CERF%20PY%2022-24%20ExA%20Proposal%20Narrative%20Combined.pdf)
 ### Existing Regional Plans for Comparison
 - 2023 COUNTY OF RIVERSIDE COMPREHENSIVE ECONOMIC DEVELOPMENT STRATEGY.pdf
 - Stan 2030 - MJC talent briefing - 3.28.2022.pdf
