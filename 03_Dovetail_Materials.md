@@ -2,62 +2,62 @@
 
 ## Dovetail Survey Response Highlights Board
 ### Career Pathways
-- Partnership with Employers and Local Businesses.PNG
-- Upskilling Opportunities.PNG
-- Career Advancement.PNG
-- Employer Training.PNG
-- Lack of Career Development Opportunities 01.PNG
-- Lack of Career Development Opportunities 02.PNG
-- Job Benefits & Flexibility.PNG
-- Low Paying Jobs.PNG
-- Safety & Security.PNG
-- Better Pay & Benefits.PNG
-- Need for Higher Paying Jobs.PNG
-- Entry-Level Job Training and Placement Programs.PNG
-- Entry-Level Jobs.PNG
-- Ineffective Hiring Requirements and Qualifications.PNG
-- Fair and Inclusive Hiring Practices.PNG
-- Unions.PNG
-- Fewer Warehouse Jobs.PNG
-- Missing Industries in Region.PNG
-- Building & Attracting New Sectors.PNG
-- Green Jobs.PNG
+- [Partnership with Employers and Local Businesses.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Career%20Pathways/Partnership%20with%20Employers%20and%20Local%20Businesses.PNG)
+- [Upskilling Opportunities.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Career%20Pathways/Upskilling%20Opportunities.PNG)
+- [Career Advancement.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Career%20Pathways/Career%20Advancement.PNG)
+- [Employer Training.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Career%20Pathways/Employer%20Training.PNG)
+- [Lack of Career Development Opportunities 01.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Career%20Pathways/Lack%20of%20Career%20Development%20Opportunities%2001.PNG)
+- [Lack of Career Development Opportunities 02.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Career%20Pathways/Lack%20of%20Career%20Development%20Opportunities%2002.PNG)
+- [Job Benefits & Flexibility.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Career%20Pathways/Job%20Benefits%20%26%20Flexibility.PNG)
+- [Low Paying Jobs.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Career%20Pathways/Low%20Paying%20Jobs.PNG)
+- [Safety & Security.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Career%20Pathways/Safety%20%26%20Security.PNG)
+- [Better Pay & Benefits.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Career%20Pathways/Better%20Pay%20%26%20Benefits.PNG)
+- [Need for Higher Paying Jobs.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Career%20Pathways/Need%20for%20Higher%20Paying%20Jobs.PNG)
+- [Entry-Level Job Training and Placement Programs.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Career%20Pathways/Entry-Level%20Job%20Training%20and%20Placement%20Programs.PNG)
+- [Entry-Level Jobs.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Career%20Pathways/Entry-Level%20Jobs.PNG)
+- [Ineffective Hiring Requirements and Qualifications.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Career%20Pathways/Ineffective%20Hiring%20Requirements%20and%20Qualifications.PNG)
+- [Fair and Inclusive Hiring Practices.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Career%20Pathways/Fair%20and%20Inclusive%20Hiring%20Practices.PNG)
+- [Unions.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Career%20Pathways/Unions.PNG)
+- [Fewer Warehouse Jobs.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Career%20Pathways/Fewer%20Warehouse%20Jobs.PNG)
+- [Missing Industries in Region.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Career%20Pathways/Missing%20Industries%20in%20Region.PNG)
+- [Building & Attracting New Sectors.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Career%20Pathways/Building%20%26%20Attracting%20New%20Sectors.PNG)
+- [Green Jobs.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Career%20Pathways/Green%20Jobs.PNG)
 ### Education & Training Access
-- Investment in Education 01.PNG
-- Investment in Education 02.PNG
-- Investment in Education 03.PNG
-- Training Opportunities 01.PNG
-- Training Opportunities 02.PNG
-- Existing Successful Programs.PNG
-- Training Collaborations.PNG
-- Solution Company-Sponsored Trainings.PNG
-- Solution State Sponsored Free Trainings.PNG
-- Cost of Education & Training.PNG
+- [Investment in Education 01.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Education%20%26%20Training%20Access/Investment%20in%20Education%2001.PNG)
+- [Investment in Education 02.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Education%20%26%20Training%20Access/Investment%20in%20Education%2002.PNG)
+- [Investment in Education 03.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Education%20%26%20Training%20Access/Investment%20in%20Education%2003.PNG)
+- [Training Opportunities 01.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Education%20%26%20Training%20Access/Training%20Opportunities%2001.PNG)
+- [Training Opportunities 02.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Education%20%26%20Training%20Access/Training%20Opportunities%2002.PNG)
+- [Existing Successful Programs.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Education%20%26%20Training%20Access/Existing%20Successful%20Programs.PNG)
+- [Training Collaborations.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Education%20%26%20Training%20Access/Training%20Collaborations.PNG)
+- [Solution Company-Sponsored Trainings.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Education%20%26%20Training%20Access/Solution%20Company-Sponsored%20Trainings.PNG)
+- [Solution State Sponsored Free Trainings.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Education%20%26%20Training%20Access/Solution%20State%20Sponsored%20Free%20Trainings.PNG)
+- [Cost of Education & Training.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Education%20%26%20Training%20Access/Cost%20of%20Education%20%26%20Training.PNG)
 ### Technology Access
-- Technology for Job Search.PNG
-- Improve Infrastructure.PNG
-- Tech Education.PNG
-- Tech Innovation.PNG
+- [Technology for Job Search.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Technology%20Access/Technology%20for%20Job%20Search.PNG)
+- [Improve Infrastructure.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Technology%20Access/Improve%20Infrastructure.PNG)
+- [Tech Education.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Technology%20Access/Tech%20Education.PNG)
+- [Tech Innovation.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Technology%20Access/Tech%20Innovation.PNG)
 ### Employee-Sponsored Housing
-- Need for Affordable Housing - Out of Scope of Employer Led Housing.PNG
-- Solution.PNG
-- Homeless Services.PNG
-- Need for more Housing - Out of Scope for Employer Led Housing.PNG
+- [Need for Affordable Housing - Out of Scope of Employer Led Housing.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Employee-Sponsored%20Housing/Need%20for%20Affordable%20Housing%20-%20Out%20of%20Scope%20of%20Employer%20Led%20Housing.PNG)
+- [Solution.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Employee-Sponsored%20Housing/Solution.PNG)
+- [Homeless Services.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Employee-Sponsored%20Housing/Homeless%20Services.PNG)
+- [Need for more Housing - Out of Scope for Employer Led Housing.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Employee-Sponsored%20Housing/Need%20for%20more%20Housing%20-%20Out%20of%20Scope%20for%20Employer%20Led%20Housing.PNG)
 ### Entrepreneurship
-- Policies to Enhance Entrepreneurship.PNG
-- Enterprise Incubators.PNG
-- Invest in Small Businesses.PNG
-- Increase Number of Small Businesses.PNG
-- Entrepreneurial Education Programs & Training.PNG
+- [Policies to Enhance Entrepreneurship.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Entrepreneurship/Policies%20to%20Enhance%20Entrepreneurship.PNG)
+- [Enterprise Incubators.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Entrepreneurship/Enterprise%20Incubators.PNG)
+- [Invest in Small Businesses.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Entrepreneurship/Invest%20in%20Small%20Businesses.PNG)
+- [Increase Number of Small Businesses.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Entrepreneurship/Increase%20Number%20of%20Small%20Businesses.PNG)
+- [Entrepreneurial Education Programs & Training.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Entrepreneurship/Entrepreneurial%20Education%20Programs%20%26%20Training.PNG)
 ### Childcare Access
-- Funding for Essential Services.PNG
-- High Childcare Costs.PNG
+- [Funding for Essential Services.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Childcare%20Access/Funding%20for%20Essential%20Services.PNG)
+- [High Childcare Costs.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Childcare%20Access/High%20Childcare%20Costs.PNG)
 ### Transportation
-- Public Transportation Cost Assistance and Improvement.PNG
-- Access to Public Transportation.PNG
-- Gas Prices Better Infrastructure and Driver License Requirement.PNG
+- [Public Transportation Cost Assistance and Improvement.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Transportation/Public%20Transportation%20Cost%20Assistance%20and%20Improvement.PNG)
+- [Access to Public Transportation.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Transportation/Access%20to%20Public%20Transportation.PNG)
+- [Gas Prices Better Infrastructure and Driver License Requirement.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Transportation/Gas%20Prices%20Better%20Infrastructure%20and%20Driver%20License%20Requirement.PNG)
 ### Building Cultural & Social Capital
-- Community Groups Marketing Communications.PNG
-- Support for Specific Populations.PNG
-- Coordination Efforts with Industry.PNG
-- Language Barriers.PNG
+- [Community Groups Marketing Communications.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Building%20Cultural%20%26%20Social%20Capital/Community%20Groups%20Marketing%20Communications.PNG)
+- [Support for Specific Populations.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Building%20Cultural%20%26%20Social%20Capital/Support%20for%20Specific%20Populations.PNG)
+- [Coordination Efforts with Industry.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Building%20Cultural%20%26%20Social%20Capital/Coordination%20Efforts%20with%20Industry.PNG)
+- [Language Barriers.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Building%20Cultural%20%26%20Social%20Capital/Language%20Barriers.PNG)

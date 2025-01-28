@@ -18,11 +18,11 @@
      - [Assent_Form_for_Minors_Templatev2](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Assent_Form_for_Minors_Templatev2)
      - [Consent_Form_Template v2](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Consent_Form_Template-v2)
      - [Parental_Consent_Form_Template (002)](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Parental_Consent_Form_Template-(002))
-     - photo_release_form.pdf
+     - [photo_release_form.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Tools%20%26%20Templates/Consent%20Forms/photo_release_form.pdf)
      - [Spanish_Thrive Inland SoCal_Video Recording Consent Form](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Spanish_Thrive-Inland-SoCal_Video-Recording-Consent-Form)
    - [Thrive Inland SoCal_Video Recording Consent Form](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Thrive-Inland-SoCal_Video-Recording-Consent-Form)
 - [SRT Meeting Notes Template](https://github.com/thrive-archive/thrive-archive.github.io/wiki/SRT-Meeting-Notes-Template.docx)
-- Gift Card Sign-In Sheet.xlsx
+- [Gift Card Sign-In Sheet.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Tools%20%26%20Templates/Gift%20Card%20Sign-In%20Sheet.xlsx)
 - [Event Planning Toolkit](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Event-Planning-Toolkit)
 - [Tools for Gathering Community Insights](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Tools-for-Gathering-Community-Insights)
 - [Thrive Inland SoCal Online Event Plan Template](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Thrive-Inland-SoCal-Online-Event-Plan-Template)
@@ -33,11 +33,11 @@
 - [Community Insights Collection Policy_DRAFT](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Community-Insights-Collection-Policy_DRAFT)
 
 ### Project Management
-- CSE-SRT Coordination Intro.pdf
-- CSE Methodology Document.pdf
-- Copy of CSE Methodology Document.pdf
+- [CSE-SRT Coordination Intro.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Project%20Management/CSE-SRT%20Coordination%20Intro.pdf)
+- [CSE Methodology Document.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Project%20Management/CSE%20Methodology%20Document.pdf)
+- [Copy of CSE Methodology Document.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Project%20Management/Copy%20of%20CSE%20Methodology%20Document.pdf)
 
-### [Insights - Coachella Valley Morongo Basin](https://github.com/thrive-archive/thrive-archive.github.io/tree/88f8263f06d9912fda027fd070ba81128ffb5c9b/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Insights%20-%20Coachella%20Valley%20Morongo%20Basin)
+### Insights - Coachella Valley Morongo Basin
 - **Summary**
    - [Coachella SRT Meeting Summary 32924.md](https://github.com/thrive-archive/thrive-archive.github.io/blob/88f8263f06d9912fda027fd070ba81128ffb5c9b/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Insights%20-%20Coachella%20Valley%20Morongo%20Basin/Summary/Coachella%20SRT%20Meeting%20Summary%2032924.md)
    - [Coachella Strategy Feedback.md](https://github.com/thrive-archive/thrive-archive.github.io/blob/88f8263f06d9912fda027fd070ba81128ffb5c9b/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Insights%20-%20Coachella%20Valley%20Morongo%20Basin/Summary/Coachella%20Strategy%20Feedback.md)
@@ -83,7 +83,7 @@
    - [20240319_SWRIV_MarchSRTMeeting_MeetingSummary_01 - Spanish](https://github.com/thrive-archive/thrive-archive.github.io/wiki/20240319_SWRIV_MarchSRTMeeting_MeetingSummary_01---Spanish)
 - **Raw Notes**
    - April Meeting
-      - participants_91098225334.csv
+      - [participants_91098225334.csv](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Insights%20-%20Southwestern%20Riverside/Raw%20Notes/April%20Meeting/participants_91098225334.csv)
       - [Sub-Regional Monthly Report April](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Sub-Regional-Monthly-Report-April)
    - May Meeting
       - [Southwest Riverside SRT May agenda](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Southwest-Riverside-SRT-May-agenda)
@@ -99,14 +99,14 @@
    - [Southwest Riverside Strategy Feedback Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Southwest-Riverside-Strategy-Feedback-Summary)
 
 ### Thrive + CSE presentations
-- Rising Voices CSE presentation 04.04.24.pptx
-- Rising Voices CSE presentation 04.04.24.pdf
+- [Rising Voices CSE presentation 04.04.24.pptx](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Thrive%20%2B%20CSE%20presentations/Rising%20Voices%20CSE%20presentation%2004.04.24.pptx)
+- [Rising Voices CSE presentation 04.04.24.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Thrive%20%2B%20CSE%20presentations/Rising%20Voices%20CSE%20presentation%2004.04.24.pdf)
  
 ### SRT Retrospective
-- Thrive Retro Timeline.pdf
+- [Thrive Retro Timeline.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/SRT%20Retrospective/Thrive%20Retro%20Timeline.pdf)
 - [SRT Retrospective and Forward Planning Reflections Agenda Sept 2024](https://github.com/thrive-archive/thrive-archive.github.io/wiki/SRT-Retrospective-and-Forward-Planning-Reflections-Agenda-Sept-2024)
 - [(To print) SRT Retrospective & Strategy Handout](https://github.com/thrive-archive/thrive-archive.github.io/wiki/(To-print)-SRT-Retrospective-&-Strategy-Handout)
-- SRT Retro Prep Timeline.pdf
+- [SRT Retro Prep Timeline.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/SRT%20Retrospective/SRT%20Retro%20Prep%20Timeline.pdf)
 - [SRT Retrospective Agenda - September](https://github.com/thrive-archive/thrive-archive.github.io/wiki/SRT-Retrospective-Agenda---September)
 - **Greater Riverside**
    - [Greater Riverside Retrospective Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Greater-Riverside-Retrospective-Summary)
