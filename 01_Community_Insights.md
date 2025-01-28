@@ -104,11 +104,11 @@
  
 ### SRT Retrospective
 - Thrive Retro Timeline.pdf
-- SRT Retrospective and Forward Planning Reflections Agenda Sept 2024
-- (To print) SRT Retrospective & Strategy Handout
+- [SRT Retrospective and Forward Planning Reflections Agenda Sept 2024](https://github.com/thrive-archive/thrive-archive.github.io/wiki/SRT-Retrospective-and-Forward-Planning-Reflections-Agenda-Sept-2024)
+- [(To print) SRT Retrospective & Strategy Handout](https://github.com/thrive-archive/thrive-archive.github.io/wiki/(To-print)-SRT-Retrospective-&-Strategy-Handout)
 - SRT Retro Prep Timeline.pdf
-- SRT Retrospective Agenda - September
+- [SRT Retrospective Agenda - September](https://github.com/thrive-archive/thrive-archive.github.io/wiki/SRT-Retrospective-Agenda---September)
 - **Greater Riverside**
-   - Greater Riverside Retrospective Summary
+   - [Greater Riverside Retrospective Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Greater-Riverside-Retrospective-Summary)
 - **Southwest Riverside**
-   - Southwest Riverside Retrospective Summary
+   - [Southwest Riverside Retrospective Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Southwest-Riverside-Retrospective-Summary)
