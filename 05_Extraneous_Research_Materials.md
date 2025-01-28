@@ -6,6 +6,8 @@
 - [African American Family Wellness Group, Thrive SB -Barriers and Solutions.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/27d4ac08c01ff7e470f540397099301f65653d39/05-extraneous-research-materials/Outreach%20Events/African_American_Family_Wellness_Group%2C_Thrive.pdf)
 - [Thrive -Community, Arts & Engagement.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/27d4ac08c01ff7e470f540397099301f65653d39/05-extraneous-research-materials/Outreach%20Events/Thrive_-_Community%2C_Arts_%26_Engagement.pdf)
 
+### Strategy Walk 2024-08-01
+
 ### Union Focus Groups
 - **Transcripts**
     - [Union Focus Group, SEIU 2015](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Union-Focus-Group,-SEIU-2015)
