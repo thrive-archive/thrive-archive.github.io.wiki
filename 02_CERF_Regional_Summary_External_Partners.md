@@ -45,7 +45,7 @@
 ## 3. Project Management
 ### CERF Core Documents
 - [Original CERF SFP_Requirements_Defns.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/CERF%20Core%20Documents/Original%20CERF%20SFP_Requirements_Defns.pdf)
-- CERF Catalyst PreDevelopment
+- [CERF Catalyst PreDevelopment](https://github.com/thrive-archive/thrive-archive.github.io/wiki/CERF-Catalyst-PreDevelopment)
 - [Combined Table CERF PY 22-24 ExA Proposal Narrative Combined.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/CERF%20Core%20Documents/Combined%20Table%20CERF%20PY%2022-24%20ExA%20Proposal%20Narrative%20Combined.pdf)
 ### Existing Regional Plans for Comparison
 - [2023 COUNTY OF RIVERSIDE COMPREHENSIVE ECONOMIC DEVELOPMENT STRATEGY.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/Existing%20Regional%20Plans%20for%20Comparison/2023%20COUNTY%20OF%20RIVERSIDE%20COMPREHENSIVE%20ECONOMIC%20DEVELOPMENT%20STRATEGY.pdf)
@@ -56,7 +56,7 @@
 - [AB-398-Report-Putting-California-on-the-High-Road-ADA-Final.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/Existing%20Regional%20Plans%20for%20Comparison/AB-398-Report-Putting-California-on-the-High-Road-ADA-Final.pdf)
 ### SWOT Analysis
 - [State-Of-The-Region-2023-Final-Print.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/SWOT%20Analysis/State-Of-The-Region-2023-Final-Print.pdf)
-- 5. CERF SFP_Requirements_SWOT Analysis
+- [5. CERF SFP_Requirements_SWOT Analysis](https://github.com/thrive-archive/thrive-archive.github.io/wiki/5.-CERF-SFP_Requirements_SWOT-Analysis)
 - [2023 06 05 SWOT Analysis Inland Empire High Roads Transition Collaborative.docx](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/SWOT%20Analysis/2023%2006%2005%20SWOT%20Analysis%20Inland%20Empire%20High%20Roads%20Transition%20Collaborative.docx)
 - [2023 HazardReport_Riverside County_v2_Final.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/SWOT%20Analysis/2023%20HazardReport_Riverside%20County_v2_Final.pdf)
 - [2023 HazardReport_San Bernardino County_v2_Final.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/SWOT%20Analysis/2023%20HazardReport_San%20Bernardino%20County_v2_Final.pdf)
@@ -64,14 +64,14 @@
 - [ACS Health Insurance ACSST1Y2021.S2701-2023-06-07T004351.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/SWOT%20Analysis/ACS%20Health%20Insurance%20ACSST1Y2021.S2701-2023-06-07T004351.xlsx)
 - [ACS Social Data DP1Y2021.DP02-2023-06-06T201848.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/SWOT%20Analysis/ACS%20Social%20Data%20DP1Y2021.DP02-2023-06-06T201848.xlsx)
 ### Old SFP Requirements
-- CERF SFP_Requirements_Data 1
-- CERF SFP_Requirements_Stakeholder Mapping
-- 1. CERF SFP_Requirements_Stakeholder Mapping
-- 2. CERF SFP_Requirements_Regional Summary
+- [CERF SFP_Requirements_Data 1](https://github.com/thrive-archive/thrive-archive.github.io/wiki/CERF-SFP_Requirements_Data-1)
+- [CERF SFP_Requirements_Stakeholder Mapping](https://github.com/thrive-archive/thrive-archive.github.io/wiki/CERF-SFP_Requirements_Stakeholder-Mapping)
+- [1. CERF SFP_Requirements_Stakeholder Mapping](https://github.com/thrive-archive/thrive-archive.github.io/wiki/1.-CERF-SFP_Requirements_Stakeholder-Mapping)
+- [2. CERF SFP_Requirements_Regional Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/2.-CERF-SFP_Requirements_Regional-Summary)
 ### 2024 Workplan and Strategy Materials
 - **April Strategy Summaries**
     - [CJF strategy summaries.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/2024%20Workplan%20and%20Strategy%20Materials/April%20Strategy%20Summaries/CJF%20strategy%20summaries.pdf)
-    - CJF strategy summaries handout
+    - [CJF strategy summaries handout](https://github.com/thrive-archive/thrive-archive.github.io/wiki/CJF-strategy-summaries-handout)
              
 ## 4. SRT Meeting Summaries & Analyses
 - 3-19 GSB Youth Panel Summary
@@ -79,9 +79,9 @@
 - 3-29 Coachella SRT Meeting Summary
 - CERFENG_MetaAnalysis0424
 - [Thrive Community Insights Report_Draft_05152024.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/4.%20SRT%20Meeting%20Summaries%20%26%20Analyses/Thrive%20Community%20Insights%20Report_Draft_05152024.docx.pdf)
-- 10-5 Western San Bernardino SRT Meeting Summary
-- 3-7 Western San Bernardino SRT Meeting Summary
-- 2-1 Western San Bernardino SRT Meeting Summary
+- [10-5 Western San Bernardino SRT Meeting Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/10-5-Western-San-Bernardino-SRT-Meeting-Summary)
+- [3-7 Western San Bernardino SRT Meeting Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/3-7-Western-San-Bernardino-SRT-Meeting-Summary)
+- [2-1 Western San Bernardino SRT Meeting Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/2-1-Western-San-Bernardino-SRT-Meeting-Summary)
 
 ## CA Jobs First, Thrive Inland SoCal Research Handouts
 - [Workforce_Thrive_Flyer_UCR.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CA%20Jobs%20First%2C%20Thrive%20Inland%20SoCal%20Research%20Handouts/Workforce_Thrive_Flyer_UCR.pdf)
@@ -95,11 +95,11 @@
 
 ## 5. SRT Strategy Feedback
 - Western San Bernardino Strategy Feedback Summary
-- Coachella Strategy Feedback
-- Greater Riverside Strategy Feedback Session Summary
-- Greater San Bernardino Strategy Feedback
-- High Desert Strategy Feedback Session
-- Southwest Riverside Strategy Feedback Summary
+- [Coachella Strategy Feedback](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Coachella-Strategy-Feedback)
+- [Greater Riverside Strategy Feedback Session Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Greater-Riverside-Strategy-Feedback-Session-Summary)
+- [Greater San Bernardino Strategy Feedback](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Greater-San-Bernardino-Strategy-Feedback)
+- [High Desert Strategy Feedback Session](https://github.com/thrive-archive/thrive-archive.github.io/wiki/High-Desert-Strategy-Feedback-Session)
+- [Southwest Riverside Strategy Feedback Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Southwest-Riverside-Strategy-Feedback-Summary)
    
 ## UCR
 ### gallerywalk
