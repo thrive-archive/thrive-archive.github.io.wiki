@@ -74,9 +74,9 @@
     - [CJF strategy summaries handout](https://github.com/thrive-archive/thrive-archive.github.io/wiki/CJF-strategy-summaries-handout)
              
 ## 4. SRT Meeting Summaries & Analyses
-- 3-19 GSB Youth Panel Summary
-- 3-19 Southwest Riverside SRT Meeting Summary
-- 3-29 Coachella SRT Meeting Summary
+- [3-19 GSB Youth Panel Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/3-19-GSB-Youth-Panel-Summary_SRT)
+- [3-19 Southwest Riverside SRT Meeting Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/3-19-Southwest-Riverside-SRT-Meeting-Summary_SRT)
+- [3-29 Coachella SRT Meeting Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/3-29-Coachella-SRT-Meeting-Summary_SRT)
 - CERFENG_MetaAnalysis0424
 - [Thrive Community Insights Report_Draft_05152024.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/4.%20SRT%20Meeting%20Summaries%20%26%20Analyses/Thrive%20Community%20Insights%20Report_Draft_05152024.docx.pdf)
 - [10-5 Western San Bernardino SRT Meeting Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/10-5-Western-San-Bernardino-SRT-Meeting-Summary)
