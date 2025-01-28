@@ -65,13 +65,13 @@
 
 ### Insights - High Desert
 - **Summary**
-   - 20240606_HD_Reviewer Committee Summary
-   - High Desert Strategy Feedback Session
+   - [20240606_HD_Reviewer Committee Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/20240606_HD_Reviewer-Committee-Summary)
+   - [High Desert Strategy Feedback Session](https://github.com/thrive-archive/thrive-archive.github.io/wiki/High-Desert-Strategy-Feedback-Session)
 
 ### Insights - Western San Bernardino
 - **Translated Summaries**
-   - WSB 2_1 Translated SRT Meeting Summary
-   - WSB 10_5 Translated SRT Meeting Summary
+   - [WSB 2_1 Translated SRT Meeting Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/WSB-2_1-Translated-SRT-Meeting-Summary)
+   - [WSB 10_5 Translated SRT Meeting Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/WSB-10_5-Translated-SRT-Meeting-Summary)
 - **Summary**
    - 4 30 & 5 24_WSB_StrategyFeedback_StrategyFeedback_01
    - 2-1 Western San Bernardino SRT Meeting Summary
