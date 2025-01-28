@@ -1,9 +1,3 @@
----
-layout: post
-title: High Desert Strategy Feedback Session Summary
-permalink: /02-cerf-regional-summary/srt-strategy-feedback/hd.html
----
-
 # **High Desert Strategy Feedback Session Summary**
 
 ## **Summary of Key Points**
