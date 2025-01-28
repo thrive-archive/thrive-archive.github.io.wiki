@@ -9,7 +9,7 @@
 
 ### Climate & Environment Analysis (CSE team)
 - [GHG loads for manufacturing.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/ab43f515afeeeb50896c503e8b71f54d67a8391a/02-cerf-regional-summary-external-partners/CSE/Climate%20%26%20Environment%20Analysis%20(CSE%20team)/GHG%20loads%20for%20manufacturing.xlsx)
-- Growth strategies climate impacts
+- [Growth strategies climate impacts](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Growth-strategies-climate-impacts)
 - [Growth strategy climate and environmental impacts.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/ab43f515afeeeb50896c503e8b71f54d67a8391a/02-cerf-regional-summary-external-partners/CSE/Climate%20%26%20Environment%20Analysis%20(CSE%20team)/Growth%20strategy%20climate%20and%20environmental%20impacts.xlsx)
 - [Manufacturing emissions overview.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/ab43f515afeeeb50896c503e8b71f54d67a8391a/02-cerf-regional-summary-external-partners/CSE/Climate%20%26%20Environment%20Analysis%20(CSE%20team)/Manufacturing%20emissions%20overview.xlsx)
 
