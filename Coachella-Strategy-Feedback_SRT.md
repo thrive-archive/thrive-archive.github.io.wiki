@@ -1,4 +1,4 @@
-**Coachella/Morongo Basin SRT Meeting and Reviewer Group Notes**  
+# Coachella/Morongo Basin SRT Meeting and Reviewer Group Notes
 May 8 and \~May 24, 2024
 
 ## **OVERVIEW:**
