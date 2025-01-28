@@ -53,11 +53,11 @@
 - [Funding for Essential Services.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Childcare%20Access/Funding%20for%20Essential%20Services.PNG)
 - [High Childcare Costs.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Childcare%20Access/High%20Childcare%20Costs.PNG)
 ### Transportation
-- Public Transportation Cost Assistance and Improvement.PNG
-- Access to Public Transportation.PNG
-- Gas Prices Better Infrastructure and Driver License Requirement.PNG
+- [Public Transportation Cost Assistance and Improvement.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Transportation/Public%20Transportation%20Cost%20Assistance%20and%20Improvement.PNG)
+- [Access to Public Transportation.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Transportation/Access%20to%20Public%20Transportation.PNG)
+- [Gas Prices Better Infrastructure and Driver License Requirement.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Transportation/Gas%20Prices%20Better%20Infrastructure%20and%20Driver%20License%20Requirement.PNG)
 ### Building Cultural & Social Capital
-- Community Groups Marketing Communications.PNG
-- Support for Specific Populations.PNG
-- Coordination Efforts with Industry.PNG
-- Language Barriers.PNG
+- [Community Groups Marketing Communications.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Building%20Cultural%20%26%20Social%20Capital/Community%20Groups%20Marketing%20Communications.PNG)
+- [Support for Specific Populations.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Building%20Cultural%20%26%20Social%20Capital/Support%20for%20Specific%20Populations.PNG)
+- [Coordination Efforts with Industry.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Building%20Cultural%20%26%20Social%20Capital/Coordination%20Efforts%20with%20Industry.PNG)
+- [Language Barriers.PNG](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/03-dovetail-materials/Dovetail%20Survey%20Response%20Highlights%20Board/Building%20Cultural%20%26%20Social%20Capital/Language%20Barriers.PNG)
