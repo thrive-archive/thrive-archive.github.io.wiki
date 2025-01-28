@@ -57,174 +57,65 @@ The main themes of conversation followed the reviewer pamphlet and included: Qua
 CJF THRIVE Inland SoCal Focus: Business services  
 PRIORITY TRADABLE INDUSTRY CLUSTER
 
-Why is the business services cluster important for inclusive regional economic  
+Why is the business services cluster important for inclusive regional economic 
 Development?
 
-The Inland SoCal Economic Assessment found that the region has a significant gap in  
-jobs that enable workers to make ends meet, obtain health insurance, and enjoy  
-stability by holding such a job over the next decade. In addition, the region’s economy  
-is overly weighted towards a small number of sectors—logistics and local-serving  
-industries such as healthcare—highlighting the need for industry diversification.  
-Several categories of business services generate quality jobs even for workers without  
-a four year degree. These occupations include the emerging area of cybersecurity and  
-subsectors related to various regional industry strengths such as freight arrangement  
-(which is part of sustainable supply chains) and engineering drafting and design (which  
-is part of advanced manufacturing). Cybersecurity is growing rapidly in response to an  
-increasingly complex cyber threat environment; the Cybersecurity Center at California  
-State University—San Bernardino (CSUSB) and other local efforts provide a foundation  
-for the region to seize this opportunity.
+The Inland SoCal Economic Assessment found that the region has a significant gap in jobs that enable workers to make ends meet, obtain health insurance, and enjoy stability by holding such a job over the next decade. In addition, the region’s economy is overly weighted towards a small number of sectors—logistics and local-serving industries such as healthcare—highlighting the need for industry diversification. Several categories of business services generate quality jobs even for workers without a four year degree. These occupations include the emerging area of cybersecurity and subsectors related to various regional industry strengths such as freight arrangement (which is part of sustainable supply chains) and engineering drafting and design (which is part of advanced manufacturing). Cybersecurity is growing rapidly in response to an increasingly complex cyber threat environment; the Cybersecurity Center at California State University—San Bernardino (CSUSB) and other local efforts provide a foundation for the region to seize this opportunity.
 
-Approach to strategy development  
-Strategy development will explore the viability of a business services cluster, with an  
-emphasis on cybersecurity, as an emerging growth opportunity for the region. This  
-process will also consider the extent to which cybersecurity is or can be integrated with  
-other industries, such as sustainable supply chains, to maximize the region’s  
-competitive advantage. Special attention will be paid to ensuring that pathways into the  
-industry are accessible to Inland SoCal residents, including those from disinvested  
-areas, by building on existing efforts underway at CSUSB.  
-While cybersecurity is the primary emphasis of the business services strategy, several  
-other elements will also be considered, including opportunities within the creative  
-economy such as graphic design and music production. Business services subsectors  
-that are relevant to the sustainable supply chains and advanced manufacturing clusters  
-will be addressed within those cluster strategies.  
+Approach to strategy development 
+Strategy development will explore the viability of a business services cluster, with an emphasis on cybersecurity, as an emerging growth opportunity for the region. This process will also consider the extent to which cybersecurity is or can be integrated with other industries, such as sustainable supply chains, to maximize the region’s competitive advantage. Special attention will be paid to ensuring that pathways into the industry are accessible to Inland SoCal residents, including those from disinvested areas, by building on existing efforts underway at CSUSB. 
+While cybersecurity is the primary emphasis of the business services strategy, several other elements will also be considered, including opportunities within the creative economy such as graphic design and music production. Business services subsectors that are relevant to the sustainable supply chains and advanced manufacturing clusters will be addressed within those cluster strategies. 
 Strategy activities will include:
 
-• Individual interviews with intermediaries involved in cybersecurity (such as CSUSB) to  
-understand the existing state of the regional industry and associated opportunities and  
-challenges.
+- Individual interviews with intermediaries involved in cybersecurity (such as CSUSB) to understand the existing state of the regional industry and associated opportunities and challenges.
 
-• Individual interviews with firms to understand market dynamics, benefits and  
-challenges of operating in the region, prospects for growth, talent needs, and related  
-issues.  
-• Desk research to investigate promising models and best practices in use within and  
-outside the Inland SoCal region.
+- Individual interviews with firms to understand market dynamics, benefits and challenges of operating in the region, prospects for growth, talent needs, and related issues. 
+- Desk research to investigate promising models and best practices in use within and outside the Inland SoCal region.
 
 Initial ideas  
-• Form an industry-led employer alliance to establish a center of gravity for the cluster.  
-• Explore a regional procurement strategy that leverages the purchasing power of  
-hospitals, defense installations, and other major buyers by aggregating local demand  
-for cybersecurity services in order to grow the cluster.  
-• Launch an accelerator program to support and attract cybersecurity entrepreneurs to  
-the region.  
-• Offer technical assistance and infrastructure supports such as sensitive  
-compartmented information facilities (SCIFs) to promote industry growth.  
-• Continue to support workforce pipeline efforts like CSUSB.
+- Form an industry-led employer alliance to establish a center of gravity for the cluster. 
+- Explore a regional procurement strategy that leverages the purchasing power of hospitals, defense installations, and other major buyers by aggregating local demand for cybersecurity services in order to grow the cluster. 
+- Launch an accelerator program to support and attract cybersecurity entrepreneurs to the region. 
+- Offer technical assistance and infrastructure supports such as sensitive compartmented information facilities (SCIFs) to promote industry growth. 
+- Continue to support workforce pipeline efforts like CSUSB.
 
-Questions to be explored  
-• To what extent is the region advancing innovation in cybersecurity (for example, by  
-developing new methods and technologies) as opposed to meeting customer needs for  
-standard cybersecurity services?  
-While Cybersecurity may be a focus, it should not be the only focus in the region.  
-There are other aspects that can be explored that will increase the number of  
-opportunities today and in the future of our community. Today, the initiative at  
-Cal State University in San Bernardino is not known widely – pretty much to the  
-people who are in the program or meet the current qualifications and are hence  
-handpicked to be apart of them. The students who complete the program are not  
-remaining in the area for employment opportunities in the IE or High Desert  
-because these jobs do not exist in the area. The training basically prepares  
-students to move away. The programs themselves are only focused on meeting  
-customer needs outside of the community.
+Questions to be explored 
+- To what extent is the region advancing innovation in cybersecurity (for example, by developing new methods and technologies) as opposed to meeting customer needs for standard cybersecurity services? 
+While Cybersecurity may be a focus, it should not be the only focus in the region. There are other aspects that can be explored that will increase the number of opportunities today and in the future of our community. Today, the initiative at Cal State University in San Bernardino is not known widely – pretty much to the people who are in the program or meet the current qualifications and are hence handpicked to be apart of them. The students who complete the program are not remaining in the area for employment opportunities in the IE or High Desert because these jobs do not exist in the area. The training basically prepares students to move away. The programs themselves are only focused on meeting customer needs outside of the community.
 
-• To what degree is the region’s value proposition grounded in back-office / remote  
-operations that serve adjacent Southern California regions and / or customers at even  
-greater distances?  
-100 percent of these programs are focused on customers/operations away from  
-the IE/HD areas.
+- To what degree is the region’s value proposition grounded in back-office / remote operations that serve adjacent Southern California regions and / or customers at even greater distances? 
+100 percent of these programs are focused on customers/operations away from the IE/HD areas.
 
-• To what extent is the region’s company ecosystem composed of small and medium-  
-sized firms as opposed to large anchors? How do these firms relate to one another? Do  
-they act as a cohesive cluster? Is there a center of gravity?  
-While there is a mix of both large, small and medium sized firms, the types of  
-opportunities for employment do not exist outside of supply chain, distribution  
-centers and warehouses – which mostly focus on the retail sector. While retail is  
-king in the area, there are very few organizations outside of this sector. People  
-who want to work outside of these sectors must ultimately leave the area to do  
-anything else int the region. These companies do not work together and in fact  
-work against each other.
+- To what extent is the region’s company ecosystem composed of small and medium- sized firms as opposed to large anchors? How do these firms relate to one another? Do they act as a cohesive cluster? Is there a center of gravity?
+While there is a mix of both large, small and medium sized firms, the types of opportunities for employment do not exist outside of supply chain, distribution centers and warehouses – which mostly focus on the retail sector. While retail is king in the area, there are very few organizations outside of this sector. People who want to work outside of these sectors must ultimately leave the area to do anything else int the region. These companies do not work together and in fact work against each other.
 
-• To what extent is the region’s emerging cybersecurity specialization integrated with  
-other regional industries such as logistics? Is there an opportunity for better integration  
-to boost the competitive advantages of both industries?  
-While several organizations exist with a cybersecurity focus, there is no  
-integration with other regional industries. To do so would take efforts from the  
-local cities and chambers who must offer incentives for organizations and  
-companies to come to the communities and bring in jobs – not just in logistics,  
-retail and supply chain but many other industries. In the HD community, the HD  
-chamber and leadership from each city would be a perfect place to start. Present  
-a unified front to companies to bring in their companies to the area.
+- To what extent is the region’s emerging cybersecurity specialization integrated with other regional industries such as logistics? Is there an opportunity for better integration to boost the competitive advantages of both industries? 
+While several organizations exist with a cybersecurity focus, there is no integration with other regional industries. To do so would take efforts from the local cities and chambers who must offer incentives for organizations and companies to come to the communities and bring in jobs – not just in logistics, retail and supply chain but many other industries. In the HD community, the HD chamber and leadership from each city would be a perfect place to start. Present a unified front to companies to bring in their companies to the area.
 
-• Beyond CSUSB’s Cybersecurity Center, what supports are needed to grow the  
-industry?  
-The industry is not inclusive. Students who want to receive this training are  
-identified in middle school and high school and the process for entering as a  
-college student is also not inclusive. To actually grow the industry, the  
-opportunity to learn the technology should be offered to every student regardless  
-of background, experience or education. Even remedial or catch up bootcamps  
-can be offered for those who might be lacking the skills up front. Additionally, if  
-we expect to grow opportunities in the region, we will need to also increase the  
-job opportunities across the region so that once people finish the training, they  
-can go to a job in their community and not have to leave the community to  
-provide for their families.
+- Beyond CSUSB’s Cybersecurity Center, what supports are needed to grow the industry? 
+The industry is not inclusive. Students who want to receive this training are identified in middle school and high school and the process for entering as a college student is also not inclusive. To actually grow the industry, the opportunity to learn the technology should be offered to every student regardless of background, experience or education. Even remedial or catch up bootcamps can be offered for those who might be lacking the skills up front. Additionally, if we expect to grow opportunities in the region, we will need to also increase the job opportunities across the region so that once people finish the training, they can go to a job in their community and not have to leave the community to provide for their families.
 
 CJF THRIVE Inland SoCal
 
 **Focus: Pathways to quality jobs in IT**  
 **ECONOMIC MOBILITY \&amp; WEALTH BUILDING**
 
-Why are pathways to quality jobs in IT important for inclusive regional economic  
-development?  
-Clear, well-supported pathways into quality information technology (IT) jobs make it  
-easier for people to prepare for and find higher-paying work. These jobs range widely  
-from IT support to data analysis to cybersecurity. Outreach, programming, and  
-wraparound supports tailored to the needs of those from historically underrepresented  
-communities can help the region tap into a more diverse talent pool and foster  
-innovation and creativity. Greater worker diversity in IT can not only improve economic  
-outcomes for historically marginalized groups but can also strengthen the overall  
-competitiveness and dynamism of the sector.
+Why are pathways to quality jobs in IT important for inclusive regional economic development? 
+Clear, well-supported pathways into quality information technology (IT) jobs make it easier for people to prepare for and find higher-paying work. These jobs range widely from IT support to data analysis to cybersecurity. Outreach, programming, and wraparound supports tailored to the needs of those from historically underrepresented communities can help the region tap into a more diverse talent pool and foster innovation and creativity. Greater worker diversity in IT can not only improve economic outcomes for historically marginalized groups but can also strengthen the overall competitiveness and dynamism of the sector.
 
-Initial ideas  
-• Implement clear pathways into quality jobs in the IT sector that provide opportunities  
-for skills development and career advancement.  
-• Offer hands-on learning experiences via internships and apprenticeships that allow  
-individuals to acquire practical skills while working alongside experienced professionals.  
-(the only way to do this is via bootcamp programs that will work to build skills  
-and then bring in resources (training and employers) into our community. There  
-are no IT related jobs in the area so collaboration with the cities/counties etc…  
-are especially needed to create programs.  
-• Connect people with employment search support and career training services,  
-including resumé writing, interview preparation, job search strategies, and other career  
-development resources. Who are the official resources that can do this? Without  
-the background training and skill development or retraining opportunities, there  
-is nothing to put on a resume’. A county wide look at bringing in new technology  
-jobs and infrastructure to support the companies into the county is needed.  
-Where is the county-wide strategic plan that discusses technological needs?  
-• Provide scholarships, tuition reimbursement, and other financial incentives to help  
-individuals overcome barriers to entry in order to pursue careers in the IT sector. The  
-need is more basic than scholarships. Even when people complete the training,
-
-where are the jobs they are being ‘trained’ for? In their local community OR in  
-Los Angeles county?  
-• Partner with local colleges, universities, and vocational schools to develop tailored  
-programs that give students relevant skills and knowledge needed for in-demand IT  
-roles. It’s not just partnering with schools, its meeting with the corporations that  
-are in the county as well as those companies who are looking to establish new  
-work locations and ensuring that the working population of people have the skills  
-and resources to do it.  
-• Connect aspiring IT professionals with mentors in the sector who can provide  
-guidance and support in navigating challenges and achieving career goals.  
-Mentors in SB County / High Desert do not exist in volume in the area and neither  
-do large numbers of jobs in IT. Until the county and cities include a way to bring  
-jobs in IT to the area, this is putting the cart before the horse.  
-• Promote diversity and inclusion by actively recruiting and supporting individuals from  
-historically underrepresented backgrounds.  
+Initial ideas 
+- Implement clear pathways into quality jobs in the IT sector that provide opportunities for skills development and career advancement. 
+- Offer hands-on learning experiences via internships and apprenticeships that allow individuals to acquire practical skills while working alongside experienced professionals. (the only way to do this is via bootcamp programs that will work to build skills and then bring in resources (training and employers) into our community. There are no IT related jobs in the area so collaboration with the cities/counties etc… are especially needed to create programs. 
+- Connect people with employment search support and career training services, including resumé writing, interview preparation, job search strategies, and other career development resources. Who are the official resources that can do this? Without the background training and skill development or retraining opportunities, there is nothing to put on a resume’. A county wide look at bringing in new technology jobs and infrastructure to support the companies into the county is needed. Where is the county-wide strategic plan that discusses technological needs? 
+- Provide scholarships, tuition reimbursement, and other financial incentives to help individuals overcome barriers to entry in order to pursue careers in the IT sector. The need is more basic than scholarships. Even when people complete the training, where are the jobs they are being ‘trained’ for? In their local community OR in Los Angeles county? 
+- Partner with local colleges, universities, and vocational schools to develop tailored programs that give students relevant skills and knowledge needed for in-demand IT roles. It’s not just partnering with schools, its meeting with the corporations that are in the county as well as those companies who are looking to establish new work locations and ensuring that the working population of people have the skills and resources to do it. 
+- Connect aspiring IT professionals with mentors in the sector who can provide guidance and support in navigating challenges and achieving career goals. Mentors in SB County / High Desert do not exist in volume in the area and neither do large numbers of jobs in IT. Until the county and cities include a way to bring jobs in IT to the area, this is putting the cart before the horse. 
+- Promote diversity and inclusion by actively recruiting and supporting individuals from historically underrepresented backgrounds. 
 D\&amp;I can be incorporated once jobs have been identified and positioned.
 
-Specific feedback requests  
-We know that some of these solutions have been piloted in the region in the past and  
-would like to hear how successful they were and what could be improved. If successful,  
-how scalable / broadly applicable are these approaches?  
-Focusing on IT / Cybersecurity is possible only if there is an influx of new  
-companies and industries to support the people we are preparing for these roles.
+Specific feedback requests 
+We know that some of these solutions have been piloted in the region in the past and would like to hear how successful they were and what could be improved. If successful, how scalable / broadly applicable are these approaches? 
+Focusing on IT / Cybersecurity is possible only if there is an influx of new companies and industries to support the people we are preparing for these roles.
 
 **Focus: Pathways to Healthcare jobs**
 
