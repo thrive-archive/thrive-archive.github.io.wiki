@@ -94,7 +94,7 @@
 - [Thrive-CA Jobs First Executive Summary .pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CA%20Jobs%20First%2C%20Thrive%20Inland%20SoCal%20Research%20Handouts/Thrive-CA%20Jobs%20First%20Executive%20Summary%20.pdf)
 
 ## 5. SRT Strategy Feedback
-- Western San Bernardino Strategy Feedback Summary
+- [Western San Bernardino Strategy Feedback Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Western-San-Bernardino-Strategy-Feedback-Summary_SRT)
 - [Coachella Strategy Feedback](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Coachella-Strategy-Feedback)
 - [Greater Riverside Strategy Feedback Session Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Greater-Riverside-Strategy-Feedback-Session-Summary)
 - [Greater San Bernardino Strategy Feedback](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Greater-San-Bernardino-Strategy-Feedback)
