@@ -95,10 +95,10 @@
 
 ## 5. SRT Strategy Feedback
 - [Western San Bernardino Strategy Feedback Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Western-San-Bernardino-Strategy-Feedback-Summary_SRT)
-- [Coachella Strategy Feedback](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Coachella-Strategy-Feedback)
-- [Greater Riverside Strategy Feedback Session Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Greater-Riverside-Strategy-Feedback-Session-Summary)
-- [Greater San Bernardino Strategy Feedback](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Greater-San-Bernardino-Strategy-Feedback)
-- [High Desert Strategy Feedback Session](https://github.com/thrive-archive/thrive-archive.github.io/wiki/High-Desert-Strategy-Feedback-Session)
+- [Coachella Strategy Feedback](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Coachella-Strategy-Feedback_SRT)
+- [Greater Riverside Strategy Feedback Session Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Greater-Riverside-Strategy-Feedback-Session-Summary_SRT)
+- [Greater San Bernardino Strategy Feedback](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Greater-San-Bernardino-Strategy-Feedback_SRT)
+- [High Desert Strategy Feedback Session](https://github.com/thrive-archive/thrive-archive.github.io/wiki/High-Desert-Strategy-Feedback-Session_SRT)
 - [Southwest Riverside Strategy Feedback Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Southwest-Riverside-Strategy-Feedback-Summary)
    
 ## UCR
