@@ -1,17 +1,17 @@
 # CERF Regional Summary External Partners
 
-- Outreach Appendix Executive Summary.docx
-- Outreach & Engagement Appendix.pdf
+- [Outreach Appendix Executive Summary.docx](https://github.com/thrive-archive/thrive-archive.github.io/blob/ab43f515afeeeb50896c503e8b71f54d67a8391a/02-cerf-regional-summary-external-partners/Outreach%20Appendix%20Executive%20Summary.md)
+- [Outreach & Engagement Appendix.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/ab43f515afeeeb50896c503e8b71f54d67a8391a/02-cerf-regional-summary-external-partners/Outreach%20%26%20Engagement%20Appendix.md)
   
 ## CSE
-- 20231208_CERF_CSE_Climate-Energy-Envr_Presentation_Spanish.pdf
-- 20231208_CERF_CSE_Climate-Energy-Envr_Presentation_Mandarin.pdf
+- [20231208_CERF_CSE_Climate-Energy-Envr_Presentation_Spanish.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/ab43f515afeeeb50896c503e8b71f54d67a8391a/02-cerf-regional-summary-external-partners/CSE/20231208_CERF_CSE_Climate-Energy-Envr_Presentation_Spanish.pdf)
+- [20231208_CERF_CSE_Climate-Energy-Envr_Presentation_Mandarin.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/ab43f515afeeeb50896c503e8b71f54d67a8391a/02-cerf-regional-summary-external-partners/CSE/20231208_CERF_CSE_Climate-Energy-Envr_Presentation_Mandarin.pdf)
 
 ### Climate & Environment Analysis (CSE team)
-- GHG loads for manufacturing.xlsx
+- [GHG loads for manufacturing.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/ab43f515afeeeb50896c503e8b71f54d67a8391a/02-cerf-regional-summary-external-partners/CSE/Climate%20%26%20Environment%20Analysis%20(CSE%20team)/GHG%20loads%20for%20manufacturing.xlsx)
 - Growth strategies climate impacts
-- Growth strategy climate and environmental impacts.xlsx
-- Manufacturing emissions overview.xlsx
+- [Growth strategy climate and environmental impacts.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/ab43f515afeeeb50896c503e8b71f54d67a8391a/02-cerf-regional-summary-external-partners/CSE/Climate%20%26%20Environment%20Analysis%20(CSE%20team)/Growth%20strategy%20climate%20and%20environmental%20impacts.xlsx)
+- [Manufacturing emissions overview.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/ab43f515afeeeb50896c503e8b71f54d67a8391a/02-cerf-regional-summary-external-partners/CSE/Climate%20%26%20Environment%20Analysis%20(CSE%20team)/Manufacturing%20emissions%20overview.xlsx)
 
 ### CSE Research Updates
 - 20231106_CERF Research Summary_Climate.xlsx
