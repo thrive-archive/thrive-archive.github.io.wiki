@@ -1,1 +1,119 @@
 # CERF Regional Summary External Partners
+
+- Outreach Appendix Executive Summary.docx
+- Outreach & Engagement Appendix.pdf
+  
+## CSE
+- 20231208_CERF_CSE_Climate-Energy-Envr_Presentation_Spanish.pdf
+- 20231208_CERF_CSE_Climate-Energy-Envr_Presentation_Mandarin.pdf
+
+### Climate & Environment Analysis (CSE team)
+- GHG loads for manufacturing.xlsx
+- Growth strategies climate impacts
+- Growth strategy climate and environmental impacts.xlsx
+- Manufacturing emissions overview.xlsx
+
+### CSE Research Updates
+- 20231106_CERF Research Summary_Climate.xlsx
+- Archive_Thrive Inland SoCal Project_CSE-Report_CC_20231129-staticdwnld.pdf
+- **CSE Climate Notes**
+  - CHPR071SanBernardino_County2-23-17.pdf
+  - CHPR065Riverside__County2-23-17.pdf
+
+### Data
+- CARB_data_for_mapping.xlsx
+- land_use_state_data.xlsx
+- Example of USDA soil survey web data.pdf
+
+### MHDV GHG Estimates
+- MHDV_GHG_Notes.docx
+- EMFAC fleet.xlsx
+
+### CSE Research Deliverables May 2024
+- Assessing Climate, Energy, and Environmental Impacts.docx
+- Summary of Research Components.docx
+- **Logistics Industry**
+    - Logistics Industry Emissions
+- **Impact of Growth Strategies**
+    - Growth strategy climate and environmental impacts.xlsx
+    - Growth strategies climate impacts
+    - CERF_Climate Mitigation Efforts_draft.xlsx
+
+## 2. Executive Summary
+- Thrive-CA Jobs First Executive Summary.pdf
+    
+## 3. Project Management
+### CERF Core Documents
+- Original CERF SFP_Requirements_Defns.pdf
+- CERF Catalyst PreDevelopment
+- Combined Table CERF PY 22-24 ExA Proposal Narrative Combined.pdf
+### Existing Regional Plans for Comparison
+- 2023 COUNTY OF RIVERSIDE COMPREHENSIVE ECONOMIC DEVELOPMENT STRATEGY.pdf
+- Stan 2030 - MJC talent briefing - 3.28.2022.pdf
+- San Bernardino LMI Full Report 09 13 2022.pptx
+- RCWDB Local Plan - BoS+WDB Signed.pdf
+- IE Regional Plan - BoS+WDB  Signed-.pdf
+- AB-398-Report-Putting-California-on-the-High-Road-ADA-Final.pdf
+### SWOT Analysis
+- State-Of-The-Region-2023-Final-Print.pdf
+- 5. CERF SFP_Requirements_SWOT Analysis
+- 2023 06 05 SWOT Analysis Inland Empire High Roads Transition Collaborative.docx
+- 2023 HazardReport_Riverside County_v2_Final.pdf
+- 2023 HazardReport_San Bernardino County_v2_Final.pdf
+- ACS Economic Data DP1Y2021.DP03-2023-06-06T170845.xlsx
+- ACS Health Insurance ACSST1Y2021.S2701-2023-06-07T004351.xlsx
+- ACS Social Data DP1Y2021.DP02-2023-06-06T201848.xlsx
+### Old SFP Requirements
+- CERF SFP_Requirements_Data 1
+- CERF SFP_Requirements_Stakeholder Mapping
+- 1. CERF SFP_Requirements_Stakeholder Mapping
+- 2. CERF SFP_Requirements_Regional Summary
+### 2024 Workplan and Strategy Materials
+- **April Strategy Summaries**
+    - CJF strategy summaries.pdf
+    - CJF strategy summaries handout
+             
+## 4. SRT Meeting Summaries & Analyses
+- 3-19 GSB Youth Panel Summary
+- 3-19 Southwest Riverside SRT Meeting Summary
+- 3-29 Coachella SRT Meeting Summary
+- CERFENG_MetaAnalysis0424
+- Thrive Community Insights Report_Draft_05152024.pdf
+- 10-5 Western San Bernardino SRT Meeting Summary
+- 3-7 Western San Bernardino SRT Meeting Summary
+- 2-1 Western San Bernardino SRT Meeting Summary
+
+## CA Jobs First, Thrive Inland SoCal Research Handouts
+- Workforce_Thrive_Flyer_UCR.pdf
+- Climate_Thrive_Flyer_CSE.pdf
+- Economy_Thrive_Flyer_Brookings.pdf
+- Energy_Resources_Thrive_Flyer_CSE.pdf
+- Environmental_Impacts_Thrive_Flyer_CSE.pdf
+- Opportunity_Jobs_Thrive_Flyer_Brookings.pdf
+- Public_Health_Thrive_Flyer.pdf
+- Thrive-CA Jobs First Executive Summary .pdf
+
+## 5. SRT Strategy Feedback
+- Western San Bernardino Strategy Feedback Summary
+- Coachella Strategy Feedback
+- Greater Riverside Strategy Feedback Session Summary
+- Greater San Bernardino Strategy Feedback
+- High Desert Strategy Feedback Session
+- Southwest Riverside Strategy Feedback Summary
+   
+## UCR
+### gallerywalk
+- THRIVE Strategy Poster - childcare.pdf
+- THRIVE Strategy Poster - entrepreneur.pdf
+- THRIVE Strategy Poster - housing.pdf
+- THRIVE Strategy Poster - pathways consolidated.pdf
+- THRIVE Strategy Poster - qualityjobs.pdf
+- THRIVE Strategy Poster - social cultural cap.pdf
+- THRIVE Strategy Poster - technology.pdf
+- THRIVE Strategy Poster - transportation.pdf
+- THRIVE Strategy Poster -- Clean adoption.pdf
+- THRIVE Strategy Poster -- Clean innovation.pdf
+- THRIVE Strategy Posters -- Consolidated.pdf
+- **Labor Market Analysis (IELCC-CSI team)**
+    - Labor Market Analysis_ Full Report (Final Dec. 22).pdf
+                
