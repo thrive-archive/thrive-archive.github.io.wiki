@@ -5,6 +5,38 @@
 
 ## Community Insights and Outreach
 
+- [Snake_Timeline_Flyer.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/ba8f04a20f4bd42b4afe88e109c3424a56fbc6ce/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Snake_Timeline_Flyer.pdf)
+
+### **Tools & Templates**
+- **Surveys**
+   - 2023 Community Surveys
+      - Community Survey Questions
+- **Community Insights - Phase 2 survey (Feb-Mar 2024)**
+      - Paper Copy - (Spanish) Phase 2 Community Insights Survey
+      - Paper Copy - (English) Phase 2 Community Insights Survey
+- **Consent Forms**
+      - Assent_Form_for_Minors_Templatev2
+      - Consent_Form_Template v2
+      - Parental_Consent_Form_Template (002)
+      - photo_release_form.pdf
+      - Spanish_Thrive Inland SoCal_Video Recording Consent Form
+      - Thrive Inland SoCal_Video Recording Consent Form
+- SRT Meeting Notes Template
+- Gift Card Sign-In Sheet.xlsx
+- Event Planning Toolkit
+- Tools for Gathering Community Insights
+- Thrive Inland SoCal Online Event Plan Template
+- Outreach & Engagement Plan Template
+- Event Note Taking Template
+- Thrive Inland SoCal Event Plan Template
+- Data Collection Policy for Thrive Engagement Map_DRAFT
+- Community Insights Collection Policy_DRAFT
+
+### Project Management
+- CSE-SRT Coordination Intro.pdf
+- CSE Methodology Document.pdf
+- Copy of CSE Methodology Document.pdf
+
 ### [Insights - Coachella Valley Morongo Basin](https://github.com/thrive-archive/thrive-archive.github.io/tree/88f8263f06d9912fda027fd070ba81128ffb5c9b/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Insights%20-%20Coachella%20Valley%20Morongo%20Basin)
 - **Summary**
    - [Coachella SRT Meeting Summary 32924.md](https://github.com/thrive-archive/thrive-archive.github.io/blob/88f8263f06d9912fda027fd070ba81128ffb5c9b/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Insights%20-%20Coachella%20Valley%20Morongo%20Basin/Summary/Coachella%20SRT%20Meeting%20Summary%2032924.md)
@@ -12,8 +44,71 @@
 - **Translated Summaries**
    - [Coachella SRT Meeting Summary 32924 - Spanish.md](https://github.com/thrive-archive/thrive-archive.github.io/blob/88f8263f06d9912fda027fd070ba81128ffb5c9b/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Insights%20-%20Coachella%20Valley%20Morongo%20Basin/Translated%20Summaries/Coachella%20SRT%20Meeting%20Summary%2032924%20-%20Spanish.md)
 
-### [Insights - Greater Riverside](https://github.com/thrive-archive/thrive-archive.github.io/tree/88f8263f06d9912fda027fd070ba81128ffb5c9b/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Insights%20-%20Greater%20Riverside)
-- **Summary**
-   - [20240328_GRIV_ReentryConferenceListeningSession_ReentryConferenceListeningSessionNotes_01.md](https://github.com/thrive-archive/thrive-archive.github.io/blob/88f8263f06d9912fda027fd070ba81128ffb5c9b/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Insights%20-%20Greater%20Riverside/Summary/20240328_GRIV_ReentryConferenceListeningSession_ReentryConferenceListeningSessionNotes_01.md)
-
+### Insights - Greater Riverside
 - **Translated Summaries**
+   - Greater Riverside 3_7 Starting Over Inc. - Spanish
+- **Summary**
+   - 20240328_GRIV_ReentryConferenceListeningSession_ReentryConferenceListeningSessionNotes_01
+   - 3-7 Greater Riverside SRT Starting Over Event Summary
+   - 20240405_GRIV_CaliforniaIndianManpowerConsortium_ListeningSessionNotes_01
+   - Greater Riverside Strategy Feedback Session Summary
+   - GRIV_BanningBoys&GirlsClub Summary
+
+### Insights - Greater San Bernardino
+- **Translated Summaries**
+   - GSB Youth Panel Summary - Spanish   
+- **Summary**
+   - GSB Youth Panel Summary
+   - 20240425_GSB_AprilSRTMeeting_Summary
+   - 20240528_GSB_NonprofitPanel_MeetingNotes_01
+   - Greater San Bernardino Strategy Feedback
+
+### Insights - High Desert
+- **Summary**
+   - 20240606_HD_Reviewer Committee Summary
+   - High Desert Strategy Feedback Session
+
+### Insights - Western San Bernardino
+- **Translated Summaries**
+   - WSB 2_1 Translated SRT Meeting Summary
+   - WSB 10_5 Translated SRT Meeting Summary
+- **Summary**
+   - 4 30 & 5 24_WSB_StrategyFeedback_StrategyFeedback_01
+   - 2-1 Western San Bernardino SRT Meeting Summary
+   - 3-7 Western San Bernardino SRT Meeting Summary 
+   - 10-5 Western San Bernardino SRT Meeting Summary
+
+### Insights - Southwestern Riverside
+- **Translated Summaries**
+   - 20240319_SWRIV_MarchSRTMeeting_MeetingSummary_01 - Spanish
+- **Raw Notes**
+   - April Meeting
+      - participants_91098225334.csv
+      - Sub-Regional Monthly Report April
+   - May Meeting
+      - Southwest Riverside SRT May agenda
+   - June Meeting
+      - Southwest Riverside SRT June agenda
+   - July Meeting
+      - Southwest Riverside SRT July agenda
+   - August Meeting
+      - Southwest Riverside SRT August agenda         
+- **Summary**
+   - 20240319_SWRIV_MarchSRTMeeting_MeetingSummary_01
+   - 20240521_SWRIV_StrategyFeedback_Summary
+   - Southwest Riverside Strategy Feedback Summary
+
+### Thrive + CSE presentations
+- Rising Voices CSE presentation 04.04.24.pptx
+- Rising Voices CSE presentation 04.04.24.pdf
+ 
+### SRT Retrospective
+- Thrive Retro Timeline.pdf
+- SRT Retrospective and Forward Planning Reflections Agenda Sept 2024
+- (To print) SRT Retrospective & Strategy Handout
+- SRT Retro Prep Timeline.pdf
+- SRT Retrospective Agenda - September
+- **Greater Riverside**
+   - Greater Riverside Retrospective Summary
+- **Southwest Riverside**
+   - Southwest Riverside Retrospective Summary
