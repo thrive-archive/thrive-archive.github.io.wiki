@@ -13,10 +13,10 @@
       - [Community Survey Questions](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Community-Survey-Questions)
 - **Community Insights - Phase 2 survey (Feb-Mar 2024)**
      - [Paper Copy - (Spanish) Phase 2 Community Insights Survey](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Paper-Copy---(Spanish)-Phase-2-Community-Insights-Survey)
-     - Paper Copy - (English) Phase 2 Community Insights Survey
+     - [Paper Copy - (English) Phase 2 Community Insights Survey](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Paper-Copy---(English)-Phase-2-Community-Insights-Survey)
 - **Consent Forms**
-     - Assent_Form_for_Minors_Templatev2
-     - Consent_Form_Template v2
+     - [Assent_Form_for_Minors_Templatev2](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Assent_Form_for_Minors_Templatev2)
+     - [Consent_Form_Template v2](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Consent_Form_Template-v2)
      - Parental_Consent_Form_Template (002)
      - photo_release_form.pdf
      - Spanish_Thrive Inland SoCal_Video Recording Consent Form
