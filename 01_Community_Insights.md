@@ -80,23 +80,23 @@
 
 ### Insights - Southwestern Riverside
 - **Translated Summaries**
-   - 20240319_SWRIV_MarchSRTMeeting_MeetingSummary_01 - Spanish
+   - [20240319_SWRIV_MarchSRTMeeting_MeetingSummary_01 - Spanish](https://github.com/thrive-archive/thrive-archive.github.io/wiki/20240319_SWRIV_MarchSRTMeeting_MeetingSummary_01---Spanish)
 - **Raw Notes**
    - April Meeting
       - participants_91098225334.csv
-      - Sub-Regional Monthly Report April
+      - [Sub-Regional Monthly Report April](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Sub-Regional-Monthly-Report-April)
    - May Meeting
-      - Southwest Riverside SRT May agenda
+      - [Southwest Riverside SRT May agenda](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Southwest-Riverside-SRT-May-agenda)
    - June Meeting
-      - Southwest Riverside SRT June agenda
+      - [Southwest Riverside SRT June agenda](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Southwest-Riverside-SRT-June-agenda)
    - July Meeting
-      - Southwest Riverside SRT July agenda
+      - [Southwest Riverside SRT July agenda](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Southwest-Riverside-SRT-July-agenda)
    - August Meeting
-      - Southwest Riverside SRT August agenda         
+      - [Southwest Riverside SRT August agenda](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Southwest-Riverside-SRT-August-agenda)      
 - **Summary**
-   - 20240319_SWRIV_MarchSRTMeeting_MeetingSummary_01
-   - 20240521_SWRIV_StrategyFeedback_Summary
-   - Southwest Riverside Strategy Feedback Summary
+   - [20240319_SWRIV_MarchSRTMeeting_MeetingSummary_01](https://github.com/thrive-archive/thrive-archive.github.io/wiki/20240319_SWRIV_MarchSRTMeeting_MeetingSummary_01)
+   - [20240521_SWRIV_StrategyFeedback_Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/20240521_SWRIV_StrategyFeedback_Summary)
+   - [Southwest Riverside Strategy Feedback Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Southwest-Riverside-Strategy-Feedback-Summary)
 
 ### Thrive + CSE presentations
 - Rising Voices CSE presentation 04.04.24.pptx
