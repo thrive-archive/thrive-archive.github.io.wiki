@@ -78,20 +78,20 @@
 - 3-19 Southwest Riverside SRT Meeting Summary
 - 3-29 Coachella SRT Meeting Summary
 - CERFENG_MetaAnalysis0424
-- Thrive Community Insights Report_Draft_05152024.pdf
+- [Thrive Community Insights Report_Draft_05152024.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/4.%20SRT%20Meeting%20Summaries%20%26%20Analyses/Thrive%20Community%20Insights%20Report_Draft_05152024.docx.pdf)
 - 10-5 Western San Bernardino SRT Meeting Summary
 - 3-7 Western San Bernardino SRT Meeting Summary
 - 2-1 Western San Bernardino SRT Meeting Summary
 
 ## CA Jobs First, Thrive Inland SoCal Research Handouts
-- Workforce_Thrive_Flyer_UCR.pdf
-- Climate_Thrive_Flyer_CSE.pdf
-- Economy_Thrive_Flyer_Brookings.pdf
-- Energy_Resources_Thrive_Flyer_CSE.pdf
-- Environmental_Impacts_Thrive_Flyer_CSE.pdf
-- Opportunity_Jobs_Thrive_Flyer_Brookings.pdf
-- Public_Health_Thrive_Flyer.pdf
-- Thrive-CA Jobs First Executive Summary .pdf
+- [Workforce_Thrive_Flyer_UCR.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CA%20Jobs%20First%2C%20Thrive%20Inland%20SoCal%20Research%20Handouts/Workforce_Thrive_Flyer_UCR.pdf)
+- [Climate_Thrive_Flyer_CSE.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CA%20Jobs%20First%2C%20Thrive%20Inland%20SoCal%20Research%20Handouts/Climate_Thrive_Flyer_CSE.pdf)
+- [Economy_Thrive_Flyer_Brookings.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CA%20Jobs%20First%2C%20Thrive%20Inland%20SoCal%20Research%20Handouts/Economy_Thrive_Flyer_Brookings.pdf)
+- [Energy_Resources_Thrive_Flyer_CSE.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CA%20Jobs%20First%2C%20Thrive%20Inland%20SoCal%20Research%20Handouts/Energy_Resources_Thrive_Flyer_CSE.pdf)
+- [Environmental_Impacts_Thrive_Flyer_CSE.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CA%20Jobs%20First%2C%20Thrive%20Inland%20SoCal%20Research%20Handouts/Environmental_Impacts_Thrive_Flyer_CSE.pdf)
+- [Opportunity_Jobs_Thrive_Flyer_Brookings.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CA%20Jobs%20First%2C%20Thrive%20Inland%20SoCal%20Research%20Handouts/Opportunity_Jobs_Thrive_Flyer_Brookings.pdf)
+- [Public_Health_Thrive_Flyer.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CA%20Jobs%20First%2C%20Thrive%20Inland%20SoCal%20Research%20Handouts/Public_Health_Thrive_Flyer.pdf)
+- [Thrive-CA Jobs First Executive Summary .pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CA%20Jobs%20First%2C%20Thrive%20Inland%20SoCal%20Research%20Handouts/Thrive-CA%20Jobs%20First%20Executive%20Summary%20.pdf)
 
 ## 5. SRT Strategy Feedback
 - Western San Bernardino Strategy Feedback Summary
