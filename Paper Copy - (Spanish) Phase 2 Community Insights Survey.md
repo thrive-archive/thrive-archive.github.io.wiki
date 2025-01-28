@@ -112,7 +112,7 @@ El mapa de participación (que se muestra a continuación) mostrará visualmente
           * Afiliación (grupos de afinidad con los que usted o su organización se identifican)  
    2. No, prefiero no aparecer en el mapa (optar por no participar).
 
-Perspectivas de la comunidad: ¡Comparta su visión para el futuro de nuestra región\! [(20-30](https://docs.google.com/document/d/1S49OJM9OPsAJDVRsSytu27UlbAOyi3UYK0_SnLVvDno/edit#heading=h.5hzmqzvgawic) [minutos](https://docs.google.com/document/d/1S49OJM9OPsAJDVRsSytu27UlbAOyi3UYK0_SnLVvDno/edit#heading=h.jjx0adfheitl)[)](https://docs.google.com/document/d/1S49OJM9OPsAJDVRsSytu27UlbAOyi3UYK0_SnLVvDno/edit#heading=h.5hzmqzvgawic)
+Perspectivas de la comunidad: ¡Comparta su visión para el futuro de nuestra región\! (20-30 minutos)
 
 Estamos recopilando esta información para comprender sus perspectivas sobre las oportunidades de empleo e identificar las fortalezas y brechas de desarrollo económico que existen en nuestra región. Sus aportes informarán la selección de prioridades y estrategias regionales para el crecimiento económico sostenible. Estas prioridades y estrategias se incluirán en el plan de desarrollo económico regional Thrive. Responda las siguientes preguntas teniendo en cuenta su subregión. Para obtener un mapa y una lista de ciudades organizadas por seis subregiones, consulte la sección "Tabla subregional" de https://www.thriveinlandsocal.org/.
 
