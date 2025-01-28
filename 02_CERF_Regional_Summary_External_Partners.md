@@ -36,7 +36,7 @@
     - [Logistics Industry Emissions](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CSE/CSE%20Research%20Deliverables%20May%202024/Logistics%20Industry/Logistics%20Industry%20Emissions.docx)
 - **Impact of Growth Strategies**
     - [Growth strategy climate and environmental impacts.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CSE/CSE%20Research%20Deliverables%20May%202024/Impact%20of%20Growth%20Strategies/Growth%20strategy%20climate%20and%20environmental%20impacts.xlsx)
-    - Growth strategies climate impacts
+    - [Growth strategies climate impacts](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Growth-strategies-climate-impacts)
     - [CERF_Climate Mitigation Efforts_draft.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CSE/CSE%20Research%20Deliverables%20May%202024/Impact%20of%20Growth%20Strategies/Growth%20strategy%20climate%20and%20environmental%20impacts.xlsx)
 
 ## 2. Executive Summary
@@ -77,7 +77,7 @@
 - [3-19 GSB Youth Panel Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/3-19-GSB-Youth-Panel-Summary_SRT)
 - [3-19 Southwest Riverside SRT Meeting Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/3-19-Southwest-Riverside-SRT-Meeting-Summary_SRT)
 - [3-29 Coachella SRT Meeting Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/3-29-Coachella-SRT-Meeting-Summary_SRT)
-- CERFENG_MetaAnalysis0424
+- [CERFENG_MetaAnalysis0424](https://github.com/thrive-archive/thrive-archive.github.io/wiki/CERFENG_MetaAnalysis0424_SRT)
 - [Thrive Community Insights Report_Draft_05152024.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/4.%20SRT%20Meeting%20Summaries%20%26%20Analyses/Thrive%20Community%20Insights%20Report_Draft_05152024.docx.pdf)
 - [10-5 Western San Bernardino SRT Meeting Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/10-5-Western-San-Bernardino-SRT-Meeting-Summary)
 - [3-7 Western San Bernardino SRT Meeting Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/3-7-Western-San-Bernardino-SRT-Meeting-Summary)
