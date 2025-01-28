@@ -103,17 +103,17 @@
    
 ## UCR
 ### gallerywalk
-- THRIVE Strategy Poster - childcare.pdf
-- THRIVE Strategy Poster - entrepreneur.pdf
-- THRIVE Strategy Poster - housing.pdf
-- THRIVE Strategy Poster - pathways consolidated.pdf
-- THRIVE Strategy Poster - qualityjobs.pdf
-- THRIVE Strategy Poster - social cultural cap.pdf
-- THRIVE Strategy Poster - technology.pdf
-- THRIVE Strategy Poster - transportation.pdf
-- THRIVE Strategy Poster -- Clean adoption.pdf
-- THRIVE Strategy Poster -- Clean innovation.pdf
-- THRIVE Strategy Posters -- Consolidated.pdf
+- [THRIVE Strategy Poster - childcare.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/UCR/gallerywalk/THRIVE%20Strategy%20Poster%20-%20childcare.pdf)
+- [THRIVE Strategy Poster - entrepreneur.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/UCR/gallerywalk/THRIVE%20Strategy%20Poster%20-%20entrepreneur.pdf)
+- [THRIVE Strategy Poster - housing.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/UCR/gallerywalk/THRIVE%20Strategy%20Poster%20-%20housing.pdf)
+- [THRIVE Strategy Poster - pathways consolidated.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/UCR/gallerywalk/THRIVE%20Strategy%20Poster%20-%20pathways%20consolidated.pdf)
+- [THRIVE Strategy Poster - qualityjobs.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/UCR/gallerywalk/THRIVE%20Strategy%20Poster%20-%20qualityjobs.pdf)
+- [THRIVE Strategy Poster - social cultural cap.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/UCR/gallerywalk/THRIVE%20Strategy%20Poster%20-%20social%20cultural%20cap.pdf)
+- [THRIVE Strategy Poster - technology.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/UCR/gallerywalk/THRIVE%20Strategy%20Poster%20-%20technology.pdf)
+- [THRIVE Strategy Poster - transportation.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/UCR/gallerywalk/THRIVE%20Strategy%20Poster%20-%20transportation.pdf)
+- [THRIVE Strategy Poster -- Clean adoption.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/UCR/gallerywalk/THRIVE%20Strategy%20Poster%20--%20Clean%20adoption.pdf)
+- [THRIVE Strategy Poster -- Clean innovation.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/UCR/gallerywalk/THRIVE%20Strategy%20Poster%20--%20Clean%20innovation.pdf)
+- [THRIVE Strategy Posters -- Consolidated.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/UCR/gallerywalk/THRIVE%20Strategy%20Posters%20--%20Consolidated.pdf)
 - **Labor Market Analysis (IELCC-CSI team)**
-    - Labor Market Analysis_ Full Report (Final Dec. 22).pdf
+    - [Labor Market Analysis_ Full Report (Final Dec. 22).pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/UCR/Labor%20Market%20Analysis%20(IELCC-CSI%20team)/Labor%20Market%20Analysis_%20Full%20Report%20(Final%20Dec.%2022).pdf)
                 
