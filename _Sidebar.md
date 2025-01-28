@@ -17,8 +17,16 @@
   - [SRT Retrospective](https://github.com/thrive-archive/thrive-archive.github.io/wiki/01_Community_Insights#srt-retrospective)
 
 02. [**CERF Regional Summary External Partners**](https://github.com/thrive-archive/thrive-archive.github.io/wiki/02_CERF_Regional_Summary_External_Partners)
+- [CSE](https://github.com/thrive-archive/thrive-archive.github.io/wiki/02_CERF_Regional_Summary_External_Partners#cse)
+- [2. Executive Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/02_CERF_Regional_Summary_External_Partners#2-executive-summary)
+- [3. Project Management](https://github.com/thrive-archive/thrive-archive.github.io/wiki/02_CERF_Regional_Summary_External_Partners#3-project-management)
+- [4. SRT Meeting Summaries & Analyses](https://github.com/thrive-archive/thrive-archive.github.io/wiki/02_CERF_Regional_Summary_External_Partners#4-srt-meeting-summaries--analyses)
+- [CA Jobs First, Thrive Inland SoCal Research Handouts](https://github.com/thrive-archive/thrive-archive.github.io/wiki/02_CERF_Regional_Summary_External_Partners#ca-jobs-first-thrive-inland-socal-research-handouts)
+- [5. SRT Strategy Feedback](https://github.com/thrive-archive/thrive-archive.github.io/wiki/02_CERF_Regional_Summary_External_Partners#5-srt-strategy-feedback)
+- [UCR](https://github.com/thrive-archive/thrive-archive.github.io/wiki/02_CERF_Regional_Summary_External_Partners#ucr)
 
 03. [**Dovetail Materials**](https://github.com/thrive-archive/thrive-archive.github.io/wiki/03_Dovetail_Materials)
+- [Dovetail Survey Response Highlights Board](https://github.com/thrive-archive/thrive-archive.github.io/wiki/03_Dovetail_Materials#dovetail-survey-response-highlights-board)
 
 04. [**Databooks**](https://github.com/thrive-archive/thrive-archive.github.io/wiki/04_Databooks)
 
