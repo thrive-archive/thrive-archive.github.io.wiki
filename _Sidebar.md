@@ -1,10 +1,15 @@
-1. [Home](https://github.com/thrive-archive/thrive-archive.github.io/wiki/)
-+ [<FirstPageName>]([https://github.com/<Username>/](https://github.com/%3CUsername%3E/)<Project Name>/wiki/<FirstPageName>)
-+ [<SecondPageName>]([https://github.com/<Username>/](https://github.com/%3CUsername%3E/)<Project Name>/wiki/<SecondPageName>)
-+ [<ThirdPageName>]([https://github.com/<Username>/](https://github.com/%3CUsername%3E/)<Project Name>/wiki/<ThirdPageName>)
+[Home](https://github.com/thrive-archive/thrive-archive.github.io/wiki/)
 
-2. [Contextual Information](https://github.com/thrive-archive/thrive-archive.github.io/wiki/00_Contextual_Information/)
+00. [Contextual Information](https://github.com/thrive-archive/thrive-archive.github.io/wiki/00_Contextual_Information/)
 
-3. [Community Insights Subregional Table [SRT] Materials](https://github.com/thrive-archive/thrive-archive.github.io/wiki/01_Community_Insights/)
-+ [^community_insights_folder_setup.txt](https://github.com/thrive-archive/thrive-archive.github.io/blob/88f8263f06d9912fda027fd070ba81128ffb5c9b/01-community-insights-srt-materials/%5Ecommunity_insights_folder_setup.txt)
-+ [Community Insights and Outreach]
+01. [Community Insights Subregional Table [SRT] Materials](https://github.com/thrive-archive/thrive-archive.github.io/wiki/01_Community_Insights/)
+
+02. [CERF Regional Summary External Partners](https://github.com/thrive-archive/thrive-archive.github.io/wiki/02_CERF_Regional_Summary_External_Partners)
+
+03. [Dovetail Materials](https://github.com/thrive-archive/thrive-archive.github.io/wiki/03_Dovetail_Materials)
+
+04. [Databooks](https://github.com/thrive-archive/thrive-archive.github.io/wiki/04_Databooks)
+
+05. [Extraneous Research Materials](https://github.com/thrive-archive/thrive-archive.github.io/wiki/05_Extraneous_Research_Materials)
+
+06. [Final Research Report](https://github.com/thrive-archive/thrive-archive.github.io/wiki/06_Final_Research_Report)
