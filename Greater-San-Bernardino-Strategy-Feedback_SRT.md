@@ -1,10 +1,4 @@
----
-layout: post
-title: Greater SB SRT Meeting and Reviewer Group Notes
-permalink: /02-cerf-regional-summary/srt-strategy-feedback/gsb.html
----
-
-**Greater SB SRT Meeting and Reviewer Group Notes**  
+# Greater SB SRT Meeting and Reviewer Group Notes
 May 13 and \~May 24, 2024
 
 ## **OVERVIEW:**
