@@ -37,7 +37,7 @@
 - [CSE Methodology Document.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Project%20Management/CSE%20Methodology%20Document.pdf)
 - [Copy of CSE Methodology Document.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Project%20Management/Copy%20of%20CSE%20Methodology%20Document.pdf)
 
-### [Insights - Coachella Valley Morongo Basin](https://github.com/thrive-archive/thrive-archive.github.io/tree/88f8263f06d9912fda027fd070ba81128ffb5c9b/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Insights%20-%20Coachella%20Valley%20Morongo%20Basin)
+### Insights - Coachella Valley Morongo Basin
 - **Summary**
    - [Coachella SRT Meeting Summary 32924.md](https://github.com/thrive-archive/thrive-archive.github.io/blob/88f8263f06d9912fda027fd070ba81128ffb5c9b/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Insights%20-%20Coachella%20Valley%20Morongo%20Basin/Summary/Coachella%20SRT%20Meeting%20Summary%2032924.md)
    - [Coachella Strategy Feedback.md](https://github.com/thrive-archive/thrive-archive.github.io/blob/88f8263f06d9912fda027fd070ba81128ffb5c9b/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Insights%20-%20Coachella%20Valley%20Morongo%20Basin/Summary/Coachella%20Strategy%20Feedback.md)
