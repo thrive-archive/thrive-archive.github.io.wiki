@@ -17,11 +17,11 @@
 - **Consent Forms**
      - [Assent_Form_for_Minors_Templatev2](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Assent_Form_for_Minors_Templatev2)
      - [Consent_Form_Template v2](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Consent_Form_Template-v2)
-     - Parental_Consent_Form_Template (002)
+     - [Parental_Consent_Form_Template (002)](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Parental_Consent_Form_Template-(002))
      - photo_release_form.pdf
-     - Spanish_Thrive Inland SoCal_Video Recording Consent Form
-   - Thrive Inland SoCal_Video Recording Consent Form
-- SRT Meeting Notes Template
+     - [Spanish_Thrive Inland SoCal_Video Recording Consent Form](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Spanish_Thrive-Inland-SoCal_Video-Recording-Consent-Form)
+   - [Thrive Inland SoCal_Video Recording Consent Form](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Thrive-Inland-SoCal_Video-Recording-Consent-Form)
+- [SRT Meeting Notes Template](https://github.com/thrive-archive/thrive-archive.github.io/wiki/SRT-Meeting-Notes-Template.docx)
 - Gift Card Sign-In Sheet.xlsx
 - Event Planning Toolkit
 - Tools for Gathering Community Insights
