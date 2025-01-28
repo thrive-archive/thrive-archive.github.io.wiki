@@ -23,14 +23,14 @@
    - [Thrive Inland SoCal_Video Recording Consent Form](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Thrive-Inland-SoCal_Video-Recording-Consent-Form)
 - [SRT Meeting Notes Template](https://github.com/thrive-archive/thrive-archive.github.io/wiki/SRT-Meeting-Notes-Template.docx)
 - Gift Card Sign-In Sheet.xlsx
-- Event Planning Toolkit
-- Tools for Gathering Community Insights
-- Thrive Inland SoCal Online Event Plan Template
-- Outreach & Engagement Plan Template
-- Event Note Taking Template
-- Thrive Inland SoCal Event Plan Template
-- Data Collection Policy for Thrive Engagement Map_DRAFT
-- Community Insights Collection Policy_DRAFT
+- [Event Planning Toolkit](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Event-Planning-Toolkit)
+- [Tools for Gathering Community Insights](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Tools-for-Gathering-Community-Insights)
+- [Thrive Inland SoCal Online Event Plan Template](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Thrive-Inland-SoCal-Online-Event-Plan-Template)
+- [Outreach & Engagement Plan Template](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Outreach-&-Engagement-Plan-Template)
+- [Event Note Taking Template](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Event-Note-Taking-Template)
+- [Thrive Inland SoCal Event Plan Template](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Thrive-Inland-SoCal-Event-Plan-Template)
+- [Data Collection Policy for Thrive Engagement Map_DRAFT](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Data-Collection-Policy-for-Thrive-Engagement-Map_DRAFT)
+- [Community Insights Collection Policy_DRAFT](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Community-Insights-Collection-Policy_DRAFT)
 
 ### Project Management
 - CSE-SRT Coordination Intro.pdf
@@ -46,12 +46,12 @@
 
 ### Insights - Greater Riverside
 - **Translated Summaries**
-   - Greater Riverside 3_7 Starting Over Inc. - Spanish
+   - [Greater Riverside 3_7 Starting Over Inc. - Spanish](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Greater-Riverside-3_7-Starting-Over-Inc.---Spanish)
 - **Summary**
-   - 20240328_GRIV_ReentryConferenceListeningSession_ReentryConferenceListeningSessionNotes_01
-   - 3-7 Greater Riverside SRT Starting Over Event Summary
-   - 20240405_GRIV_CaliforniaIndianManpowerConsortium_ListeningSessionNotes_01
-   - Greater Riverside Strategy Feedback Session Summary
+   - [20240328_GRIV_ReentryConferenceListeningSession_ReentryConferenceListeningSessionNotes_01](https://github.com/thrive-archive/thrive-archive.github.io/wiki/20240328_GRIV_ReentryConferenceListeningSession_ReentryConferenceListeningSessionNotes_01)
+   - [3-7 Greater Riverside SRT Starting Over Event Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/3%E2%80%907-Greater-Riverside-SRT-Starting-Over-Event-Summary)
+   - [20240405_GRIV_CaliforniaIndianManpowerConsortium_ListeningSessionNotes_01](https://github.com/thrive-archive/thrive-archive.github.io/wiki/20240405_GRIV_CaliforniaIndianManpowerConsortium_ListeningSessionNotes_01)
+   - [Greater Riverside Strategy Feedback Session Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Greater-Riverside-Strategy-Feedback-Session-Summary)
    - GRIV_BanningBoys&GirlsClub Summary
 
 ### Insights - Greater San Bernardino
