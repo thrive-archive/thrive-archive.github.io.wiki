@@ -1,9 +1,3 @@
----
-layout: post
-title: Coachella/Morongo Basin SRT Meeting and Reviewer Group Notes
-permalink: /02-cerf-regional-summary/srt-strategy-feedback/cv.html
----
-
 **Coachella/Morongo Basin SRT Meeting and Reviewer Group Notes**  
 May 8 and \~May 24, 2024
 
@@ -85,7 +79,7 @@ The following are the raw notes of the in-meeting conversation around strategy r
 * It boils down to the recruitment of individuals that are interested in the advancement manufacturing industry  
 * I would like to see the strategy include mapping out where existing manufacturing units and using the information to highlight gaps in geographies that do not have sufficient units.    
   * Mapping the workforce helps to help design this initiative. Please see example    
-  ![](coachella-strategy.png)
+  ![](https://github.com/thrive-archive/thrive-archive.github.io/blob/80af82070a481b45e07e8fb2dc4a97ac13776a45/02-cerf-regional-summary-external-partners/5.%20SRT%20Strategy%20Feedback/coachella-strategy.png)
   * Geospatial mapping can enhance the environmental impact assessment as well as help tie this work into the UN SDGs
 
 **ECONOMIC MOBILITY & WEALTH BUILDING**
