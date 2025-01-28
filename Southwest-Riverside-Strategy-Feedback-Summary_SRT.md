@@ -1,9 +1,3 @@
----
-layout: post
-title: Southwestern Riverside - Strategy Feedback Meeting Summary
-permalink: /02-cerf-regional-summary/srt-strategy-feedback/swr.html
----
-
 # Southwestern Riverside \- Strategy Feedback Meeting Summary
 
 May 30, 2024
@@ -64,7 +58,7 @@ It's more than getting individuals training and providing them access, it has to
 
 Example provided:
 
-![](southwest-riverside.png)
+![](https://github.com/thrive-archive/thrive-archive.github.io/blob/80af82070a481b45e07e8fb2dc4a97ac13776a45/02-cerf-regional-summary-external-partners/5.%20SRT%20Strategy%20Feedback/southwest-riverside.png)
 
 “Geospatial mapping can enhance the environmental impact assessment as well as help tie this work into the UN SDGs” \- in response to energy and environmental impact associated with advanced manufacturing
 
