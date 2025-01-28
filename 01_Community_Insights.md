@@ -73,10 +73,10 @@
    - [WSB 2_1 Translated SRT Meeting Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/WSB-2_1-Translated-SRT-Meeting-Summary)
    - [WSB 10_5 Translated SRT Meeting Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/WSB-10_5-Translated-SRT-Meeting-Summary)
 - **Summary**
-   - 4 30 & 5 24_WSB_StrategyFeedback_StrategyFeedback_01
-   - 2-1 Western San Bernardino SRT Meeting Summary
-   - 3-7 Western San Bernardino SRT Meeting Summary 
-   - 10-5 Western San Bernardino SRT Meeting Summary
+   - [4 30 & 5 24_WSB_StrategyFeedback_StrategyFeedback_01](https://github.com/thrive-archive/thrive-archive.github.io/wiki/4_30-&-5_24_WSB_StrategyFeedback_StrategyFeedback_01)
+   - [2-1 Western San Bernardino SRT Meeting Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/2-1-Western-San-Bernardino-SRT-Meeting-Summary)
+   - [3-7 Western San Bernardino SRT Meeting Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/3-7-Western-San-Bernardino-SRT-Meeting-Summary)
+   - [10-5 Western San Bernardino SRT Meeting Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/10-5-Western-San-Bernardino-SRT-Meeting-Summary)
 
 ### Insights - Southwestern Riverside
 - **Translated Summaries**
