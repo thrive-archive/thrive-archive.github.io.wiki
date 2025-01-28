@@ -14,11 +14,11 @@
 - [Manufacturing emissions overview.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/ab43f515afeeeb50896c503e8b71f54d67a8391a/02-cerf-regional-summary-external-partners/CSE/Climate%20%26%20Environment%20Analysis%20(CSE%20team)/Manufacturing%20emissions%20overview.xlsx)
 
 ### CSE Research Updates
-- 20231106_CERF Research Summary_Climate.xlsx
-- Archive_Thrive Inland SoCal Project_CSE-Report_CC_20231129-staticdwnld.pdf
+- [20231106_CERF Research Summary_Climate.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CSE/CSE%20Research%20Updates/20231106_CERF%20Research%20Summary_Climate.xlsx)
+- [Archive_Thrive Inland SoCal Project_CSE-Report_CC_20231129-staticdwnld.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CSE/CSE%20Research%20Updates/Archive_Thrive%20Inland%20SoCal%20Project_CSE-Report_CC_20231129-staticdwnld.pdf)
 - **CSE Climate Notes**
-  - CHPR071SanBernardino_County2-23-17.pdf
-  - CHPR065Riverside__County2-23-17.pdf
+  - [CHPR071SanBernardino_County2-23-17.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CSE/CSE%20Research%20Updates/CSE%20Climate%20Notes/CHPR071SanBernardino_County2-23-17.pdf)
+  - [CHPR065Riverside__County2-23-17.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CSE/CSE%20Research%20Updates/CSE%20Climate%20Notes/CHPR065Riverside__County2-23-17.pdf)
 
 ### Data
 - CARB_data_for_mapping.xlsx
