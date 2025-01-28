@@ -52,51 +52,51 @@
    - [3-7 Greater Riverside SRT Starting Over Event Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/3%E2%80%907-Greater-Riverside-SRT-Starting-Over-Event-Summary)
    - [20240405_GRIV_CaliforniaIndianManpowerConsortium_ListeningSessionNotes_01](https://github.com/thrive-archive/thrive-archive.github.io/wiki/20240405_GRIV_CaliforniaIndianManpowerConsortium_ListeningSessionNotes_01)
    - [Greater Riverside Strategy Feedback Session Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Greater-Riverside-Strategy-Feedback-Session-Summary)
-   - GRIV_BanningBoys&GirlsClub Summary
+   - [GRIV_BanningBoys&GirlsClub Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/GRIV_BanningBoys&GirlsClub-Summary)
 
 ### Insights - Greater San Bernardino
 - **Translated Summaries**
-   - GSB Youth Panel Summary - Spanish   
+   - [GSB Youth Panel Summary - Spanish](https://github.com/thrive-archive/thrive-archive.github.io/wiki/GSB-Youth-Panel-Summary---Spanish)
 - **Summary**
-   - GSB Youth Panel Summary
-   - 20240425_GSB_AprilSRTMeeting_Summary
-   - 20240528_GSB_NonprofitPanel_MeetingNotes_01
-   - Greater San Bernardino Strategy Feedback
+   - [GSB Youth Panel Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/GSB-Youth-Panel-Summary.docx)
+   - [20240425_GSB_AprilSRTMeeting_Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/20240425_GSB_AprilSRTMeeting_Summary)
+   - [20240528_GSB_NonprofitPanel_MeetingNotes_01](https://github.com/thrive-archive/thrive-archive.github.io/wiki/20240528_GSB_NonprofitPanel_MeetingNotes_01)
+   - [Greater San Bernardino Strategy Feedback](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Greater-San-Bernardino-Strategy-Feedback)
 
 ### Insights - High Desert
 - **Summary**
-   - 20240606_HD_Reviewer Committee Summary
-   - High Desert Strategy Feedback Session
+   - [20240606_HD_Reviewer Committee Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/20240606_HD_Reviewer-Committee-Summary)
+   - [High Desert Strategy Feedback Session](https://github.com/thrive-archive/thrive-archive.github.io/wiki/High-Desert-Strategy-Feedback-Session)
 
 ### Insights - Western San Bernardino
 - **Translated Summaries**
-   - WSB 2_1 Translated SRT Meeting Summary
-   - WSB 10_5 Translated SRT Meeting Summary
+   - [WSB 2_1 Translated SRT Meeting Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/WSB-2_1-Translated-SRT-Meeting-Summary)
+   - [WSB 10_5 Translated SRT Meeting Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/WSB-10_5-Translated-SRT-Meeting-Summary)
 - **Summary**
-   - 4 30 & 5 24_WSB_StrategyFeedback_StrategyFeedback_01
-   - 2-1 Western San Bernardino SRT Meeting Summary
-   - 3-7 Western San Bernardino SRT Meeting Summary 
-   - 10-5 Western San Bernardino SRT Meeting Summary
+   - [4 30 & 5 24_WSB_StrategyFeedback_StrategyFeedback_01](https://github.com/thrive-archive/thrive-archive.github.io/wiki/4_30-&-5_24_WSB_StrategyFeedback_StrategyFeedback_01)
+   - [2-1 Western San Bernardino SRT Meeting Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/2-1-Western-San-Bernardino-SRT-Meeting-Summary)
+   - [3-7 Western San Bernardino SRT Meeting Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/3-7-Western-San-Bernardino-SRT-Meeting-Summary)
+   - [10-5 Western San Bernardino SRT Meeting Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/10-5-Western-San-Bernardino-SRT-Meeting-Summary)
 
 ### Insights - Southwestern Riverside
 - **Translated Summaries**
-   - 20240319_SWRIV_MarchSRTMeeting_MeetingSummary_01 - Spanish
+   - [20240319_SWRIV_MarchSRTMeeting_MeetingSummary_01 - Spanish](https://github.com/thrive-archive/thrive-archive.github.io/wiki/20240319_SWRIV_MarchSRTMeeting_MeetingSummary_01---Spanish)
 - **Raw Notes**
    - April Meeting
       - participants_91098225334.csv
-      - Sub-Regional Monthly Report April
+      - [Sub-Regional Monthly Report April](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Sub-Regional-Monthly-Report-April)
    - May Meeting
-      - Southwest Riverside SRT May agenda
+      - [Southwest Riverside SRT May agenda](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Southwest-Riverside-SRT-May-agenda)
    - June Meeting
-      - Southwest Riverside SRT June agenda
+      - [Southwest Riverside SRT June agenda](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Southwest-Riverside-SRT-June-agenda)
    - July Meeting
-      - Southwest Riverside SRT July agenda
+      - [Southwest Riverside SRT July agenda](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Southwest-Riverside-SRT-July-agenda)
    - August Meeting
-      - Southwest Riverside SRT August agenda         
+      - [Southwest Riverside SRT August agenda](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Southwest-Riverside-SRT-August-agenda)      
 - **Summary**
-   - 20240319_SWRIV_MarchSRTMeeting_MeetingSummary_01
-   - 20240521_SWRIV_StrategyFeedback_Summary
-   - Southwest Riverside Strategy Feedback Summary
+   - [20240319_SWRIV_MarchSRTMeeting_MeetingSummary_01](https://github.com/thrive-archive/thrive-archive.github.io/wiki/20240319_SWRIV_MarchSRTMeeting_MeetingSummary_01)
+   - [20240521_SWRIV_StrategyFeedback_Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/20240521_SWRIV_StrategyFeedback_Summary)
+   - [Southwest Riverside Strategy Feedback Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Southwest-Riverside-Strategy-Feedback-Summary)
 
 ### Thrive + CSE presentations
 - Rising Voices CSE presentation 04.04.24.pptx
@@ -104,11 +104,11 @@
  
 ### SRT Retrospective
 - Thrive Retro Timeline.pdf
-- SRT Retrospective and Forward Planning Reflections Agenda Sept 2024
-- (To print) SRT Retrospective & Strategy Handout
+- [SRT Retrospective and Forward Planning Reflections Agenda Sept 2024](https://github.com/thrive-archive/thrive-archive.github.io/wiki/SRT-Retrospective-and-Forward-Planning-Reflections-Agenda-Sept-2024)
+- [(To print) SRT Retrospective & Strategy Handout](https://github.com/thrive-archive/thrive-archive.github.io/wiki/(To-print)-SRT-Retrospective-&-Strategy-Handout)
 - SRT Retro Prep Timeline.pdf
-- SRT Retrospective Agenda - September
+- [SRT Retrospective Agenda - September](https://github.com/thrive-archive/thrive-archive.github.io/wiki/SRT-Retrospective-Agenda---September)
 - **Greater Riverside**
-   - Greater Riverside Retrospective Summary
+   - [Greater Riverside Retrospective Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Greater-Riverside-Retrospective-Summary)
 - **Southwest Riverside**
-   - Southwest Riverside Retrospective Summary
+   - [Southwest Riverside Retrospective Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Southwest-Riverside-Retrospective-Summary)
