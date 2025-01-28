@@ -12,15 +12,15 @@
    - 2023 Community Surveys
       - Community Survey Questions
 - **Community Insights - Phase 2 survey (Feb-Mar 2024)**
-      - Paper Copy - (Spanish) Phase 2 Community Insights Survey
-      - Paper Copy - (English) Phase 2 Community Insights Survey
+     - Paper Copy - (Spanish) Phase 2 Community Insights Survey
+     - Paper Copy - (English) Phase 2 Community Insights Survey
 - **Consent Forms**
-      - Assent_Form_for_Minors_Templatev2
-      - Consent_Form_Template v2
-      - Parental_Consent_Form_Template (002)
-      - photo_release_form.pdf
-      - Spanish_Thrive Inland SoCal_Video Recording Consent Form
-      - Thrive Inland SoCal_Video Recording Consent Form
+     - Assent_Form_for_Minors_Templatev2
+     - Consent_Form_Template v2
+     - Parental_Consent_Form_Template (002)
+     - photo_release_form.pdf
+     - Spanish_Thrive Inland SoCal_Video Recording Consent Form
+   - Thrive Inland SoCal_Video Recording Consent Form
 - SRT Meeting Notes Template
 - Gift Card Sign-In Sheet.xlsx
 - Event Planning Toolkit
