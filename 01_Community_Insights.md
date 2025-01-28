@@ -56,12 +56,12 @@
 
 ### Insights - Greater San Bernardino
 - **Translated Summaries**
-   - GSB Youth Panel Summary - Spanish   
+   - [GSB Youth Panel Summary - Spanish](https://github.com/thrive-archive/thrive-archive.github.io/wiki/GSB-Youth-Panel-Summary---Spanish)
 - **Summary**
-   - GSB Youth Panel Summary
-   - 20240425_GSB_AprilSRTMeeting_Summary
-   - 20240528_GSB_NonprofitPanel_MeetingNotes_01
-   - Greater San Bernardino Strategy Feedback
+   - [GSB Youth Panel Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/GSB-Youth-Panel-Summary.docx)
+   - [20240425_GSB_AprilSRTMeeting_Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/20240425_GSB_AprilSRTMeeting_Summary)
+   - [20240528_GSB_NonprofitPanel_MeetingNotes_01](https://github.com/thrive-archive/thrive-archive.github.io/wiki/20240528_GSB_NonprofitPanel_MeetingNotes_01)
+   - [Greater San Bernardino Strategy Feedback](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Greater-San-Bernardino-Strategy-Feedback)
 
 ### Insights - High Desert
 - **Summary**
