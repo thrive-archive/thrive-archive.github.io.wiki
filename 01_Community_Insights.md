@@ -83,7 +83,7 @@
    - [20240319_SWRIV_MarchSRTMeeting_MeetingSummary_01 - Spanish](https://github.com/thrive-archive/thrive-archive.github.io/wiki/20240319_SWRIV_MarchSRTMeeting_MeetingSummary_01---Spanish)
 - **Raw Notes**
    - April Meeting
-      - participants_91098225334.csv
+      - [participants_91098225334.csv](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Insights%20-%20Southwestern%20Riverside/Raw%20Notes/April%20Meeting/participants_91098225334.csv)
       - [Sub-Regional Monthly Report April](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Sub-Regional-Monthly-Report-April)
    - May Meeting
       - [Southwest Riverside SRT May agenda](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Southwest-Riverside-SRT-May-agenda)
@@ -99,14 +99,14 @@
    - [Southwest Riverside Strategy Feedback Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Southwest-Riverside-Strategy-Feedback-Summary)
 
 ### Thrive + CSE presentations
-- Rising Voices CSE presentation 04.04.24.pptx
-- Rising Voices CSE presentation 04.04.24.pdf
+- [Rising Voices CSE presentation 04.04.24.pptx](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Thrive%20%2B%20CSE%20presentations/Rising%20Voices%20CSE%20presentation%2004.04.24.pptx)
+- [Rising Voices CSE presentation 04.04.24.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Thrive%20%2B%20CSE%20presentations/Rising%20Voices%20CSE%20presentation%2004.04.24.pdf)
  
 ### SRT Retrospective
-- Thrive Retro Timeline.pdf
+- [Thrive Retro Timeline.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/SRT%20Retrospective/Thrive%20Retro%20Timeline.pdf)
 - [SRT Retrospective and Forward Planning Reflections Agenda Sept 2024](https://github.com/thrive-archive/thrive-archive.github.io/wiki/SRT-Retrospective-and-Forward-Planning-Reflections-Agenda-Sept-2024)
 - [(To print) SRT Retrospective & Strategy Handout](https://github.com/thrive-archive/thrive-archive.github.io/wiki/(To-print)-SRT-Retrospective-&-Strategy-Handout)
-- SRT Retro Prep Timeline.pdf
+- [SRT Retro Prep Timeline.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/SRT%20Retrospective/SRT%20Retro%20Prep%20Timeline.pdf)
 - [SRT Retrospective Agenda - September](https://github.com/thrive-archive/thrive-archive.github.io/wiki/SRT-Retrospective-Agenda---September)
 - **Greater Riverside**
    - [Greater Riverside Retrospective Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Greater-Riverside-Retrospective-Summary)
