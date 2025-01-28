@@ -48,12 +48,12 @@
 - CERF Catalyst PreDevelopment
 - [Combined Table CERF PY 22-24 ExA Proposal Narrative Combined.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/CERF%20Core%20Documents/Combined%20Table%20CERF%20PY%2022-24%20ExA%20Proposal%20Narrative%20Combined.pdf)
 ### Existing Regional Plans for Comparison
-- 2023 COUNTY OF RIVERSIDE COMPREHENSIVE ECONOMIC DEVELOPMENT STRATEGY.pdf
-- Stan 2030 - MJC talent briefing - 3.28.2022.pdf
-- San Bernardino LMI Full Report 09 13 2022.pptx
-- RCWDB Local Plan - BoS+WDB Signed.pdf
-- IE Regional Plan - BoS+WDB  Signed-.pdf
-- AB-398-Report-Putting-California-on-the-High-Road-ADA-Final.pdf
+- [2023 COUNTY OF RIVERSIDE COMPREHENSIVE ECONOMIC DEVELOPMENT STRATEGY.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/Existing%20Regional%20Plans%20for%20Comparison/2023%20COUNTY%20OF%20RIVERSIDE%20COMPREHENSIVE%20ECONOMIC%20DEVELOPMENT%20STRATEGY.pdf)
+- [Stan 2030 - MJC talent briefing - 3.28.2022.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/Existing%20Regional%20Plans%20for%20Comparison/Stan%202030%20-%20MJC%20talent%20briefing%20-%203.28.2022.pdf)
+- [San Bernardino LMI Full Report 09 13 2022.pptx](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/Existing%20Regional%20Plans%20for%20Comparison/San%20Bernardino%20LMI%20Full%20Report%2009%2013%202022.pptx)
+- [RCWDB Local Plan - BoS+WDB Signed.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/Existing%20Regional%20Plans%20for%20Comparison/RCWDB%20Local%20Plan%20-%20BoS%2BWDB%20Signed.pdf)
+- [IE Regional Plan - BoS+WDB  Signed-.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/Existing%20Regional%20Plans%20for%20Comparison/IE%20Regional%20Plan%20-%20BoS%2BWDB%20%20Signed-.pdf)
+- [AB-398-Report-Putting-California-on-the-High-Road-ADA-Final.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/Existing%20Regional%20Plans%20for%20Comparison/AB-398-Report-Putting-California-on-the-High-Road-ADA-Final.pdf)
 ### SWOT Analysis
 - State-Of-The-Region-2023-Final-Print.pdf
 - 5. CERF SFP_Requirements_SWOT Analysis
