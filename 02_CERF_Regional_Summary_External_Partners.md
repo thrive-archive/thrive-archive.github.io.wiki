@@ -21,9 +21,9 @@
   - [CHPR065Riverside__County2-23-17.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CSE/CSE%20Research%20Updates/CSE%20Climate%20Notes/CHPR065Riverside__County2-23-17.pdf)
 
 ### Data
-- CARB_data_for_mapping.xlsx
-- land_use_state_data.xlsx
-- Example of USDA soil survey web data.pdf
+- [CARB_data_for_mapping.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CSE/Data/CARB_data_for_mapping.xlsx)
+- [land_use_state_data.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CSE/Data/land_use_state_data.xlsx)
+- [Example of USDA soil survey web data.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/CSE/Data/Example%20of%20USDA%20soil%20survey%20web%20data.pdf)
 
 ### MHDV GHG Estimates
 - MHDV_GHG_Notes.docx
