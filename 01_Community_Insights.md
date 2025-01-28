@@ -1,4 +1,4 @@
-# Community Insights Subregional Tables Materials
+# Community Insights Subregional Table [SRT] Materials
 
 - [^community_insights_folder_setup.txt](https://github.com/thrive-archive/thrive-archive.github.io/blob/88f8263f06d9912fda027fd070ba81128ffb5c9b/01-community-insights-srt-materials/%5Ecommunity_insights_folder_setup.txt)
 - [01_Community_Insights_SRT_Folder_Catalog.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/88f8263f06d9912fda027fd070ba81128ffb5c9b/01-community-insights-srt-materials/01_Community_Insights_SRT_Folder_Catalog.xlsx)
