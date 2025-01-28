@@ -1,9 +1,10 @@
 **![](https://github.com/thrive-archive/thrive-archive.github.io/blob/613efa4149d807978441c6abfafcc08a2629e2ae/thrive_inland_socal_logo_full_color_rgb_300px_w_300ppi.png)**  
-**Encuesta de Conocimiento de la Comunidad \- Español**
+
+# Encuesta de Conocimiento de la Comunidad \- Español
 
 Le hacemos a nuestra comunidad las siguientes preguntas para recopilar información valiosa que ayudará a dar forma al plan de desarrollo económico Thrive y futuras colaboraciones en nuestra región. Sus comentarios ayudarán a identificar asociaciones relevantes y oportunidades de colaboración que respalden nuevas oportunidades económicas y de empleo. La encuesta incluye 28 preguntas y no debería tomar más de 30 minutos para completarla. Proporcionaremos un resumen de las respuestas en la primavera de 2024 para respaldar el proceso de desarrollo de la estrategia Thrive; su nombre no se adjuntará a respuestas específicas. Gracias por tomarse el tiempo para brindar sus comentarios. ¡Eres apreciado\!
 
-# Información demográfica: ¡Participe, incluyase, manténgase conectado[\!](https://docs.google.com/document/d/1S49OJM9OPsAJDVRsSytu27UlbAOyi3UYK0_SnLVvDno/edit#heading=h.jjx0adfheitl) (5-8 minutos)
+## Información demográfica: ¡Participe, incluyase, manténgase conectado! (5-8 minutos)
 
 Cuéntenos sobre usted y su trabajo. Estamos recopilando esta información para comprender los diversos orígenes de los miembros de nuestra comunidad y para ayudar a garantizar que nuestras iniciativas sean inclusivas y aborden las necesidades de todos los grupos demográficos.
 
@@ -91,7 +92,7 @@ Cuéntenos sobre usted y su trabajo. Estamos recopilando esta información para 
 1. Si  
    2. No
 
-Suscripción al mapa de participación de Thrive: ¡Hágase contado y represente nuestra región[\! (2](https://docs.google.com/document/d/1S49OJM9OPsAJDVRsSytu27UlbAOyi3UYK0_SnLVvDno/edit#heading=h.b10r1g2gqjtt) [minutos](https://docs.google.com/document/d/1S49OJM9OPsAJDVRsSytu27UlbAOyi3UYK0_SnLVvDno/edit#heading=h.jjx0adfheitl)[)](https://docs.google.com/document/d/1S49OJM9OPsAJDVRsSytu27UlbAOyi3UYK0_SnLVvDno/edit#heading=h.b10r1g2gqjtt)
+## Suscripción al mapa de participación de Thrive: ¡Hágase contado y represente nuestra región! (2 minutos)
 
 Hacemos las siguientes preguntas para brindarle la oportunidad de estar representado en nuestro Thrive Engagement Map interactivo, una herramienta visual que destaca la participación y los conocimientos de la comunidad.
 
@@ -117,7 +118,7 @@ Estamos recopilando esta información para comprender sus perspectivas sobre las
 
 Sus respuestas a estas preguntas se agregarán a las respuestas de otras personas cuando se informen a la comunidad Thrive y las citas utilizadas en resúmenes o informes no se atribuirán a personas específicas.
 
-DISPONIBILIDAD DE EMPLEO
+### DISPONIBILIDAD DE EMPLEO
 
 Al responder estas preguntas, piense en un “trabajo de calidad” como aquel que, como mínimo, paga un salario que permite a una familia cubrir los gastos básicos de subsistencia y acumular algunos ahorros cada mes, proporciona un seguro médico patrocinado por el empleador y ofrece estabilidad a largo plazo. Empleo o conduce a otro empleo de calidad en los próximos diez años.
 
@@ -144,7 +145,7 @@ Al responder estas preguntas, piense en un “trabajo de calidad” como aquel q
      
    
 
-RECURSOS DE LOS TRABAJADORES PARA EL ACCESO AL EMPLEO
+### RECURSOS DE LOS TRABAJADORES PARA EL ACCESO AL EMPLEO
 
 Encuestas anteriores identificaron muchas barreras para acceder a empleos de calidad, como brechas en capacitación y opciones de “aprender y ganar”, cuidado infantil, transporte, idioma, reingreso del encarcelamiento y servicios de colocación.
 
@@ -164,9 +165,7 @@ Encuestas anteriores identificaron muchas barreras para acceder a empleos de cal
         
    2. Si sabe dónde y cómo acceder a los recursos existentes en su subregión que permitirían el acceso a empleos de calidad, ¿dónde buscaría ayuda?
 
-## 
-
-ASOCIACIONES
+### ASOCIACIONES
 
 La capacidad de diferentes organizaciones (cívicas, gubernamentales, educativas y empresariales) para trabajar juntas en objetivos comunes es un sello distintivo de las regiones exitosas que ofrecen oportunidades económicas y calidad de vida.
 
@@ -181,6 +180,6 @@ La capacidad de diferentes organizaciones (cívicas, gubernamentales, educativas
       
 12. ¿Qué otras empresas o grupos empresariales en la subregión pueden ser fundamentales para lograr los objetivos de THRIVE Inland SoCal, independientemente de que los considere actualmente socios confiables o no?
 
-# Pensamientos Adicionales
+### Pensamientos Adicionales
 
 13. Mientras nos preparamos para desarrollar colectivamente estrategias para el plan de desarrollo económico regional Thrive Inland SoCal, proporcione cualquier comentario adicional relacionado con esta encuesta o preguntas adicionales que sería útil abordar.
