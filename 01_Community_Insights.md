@@ -52,7 +52,7 @@
    - [3-7 Greater Riverside SRT Starting Over Event Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/3%E2%80%907-Greater-Riverside-SRT-Starting-Over-Event-Summary)
    - [20240405_GRIV_CaliforniaIndianManpowerConsortium_ListeningSessionNotes_01](https://github.com/thrive-archive/thrive-archive.github.io/wiki/20240405_GRIV_CaliforniaIndianManpowerConsortium_ListeningSessionNotes_01)
    - [Greater Riverside Strategy Feedback Session Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Greater-Riverside-Strategy-Feedback-Session-Summary)
-   - GRIV_BanningBoys&GirlsClub Summary
+   - [GRIV_BanningBoys&GirlsClub Summary](https://github.com/thrive-archive/thrive-archive.github.io/wiki/GRIV_BanningBoys&GirlsClub-Summary)
 
 ### Insights - Greater San Bernardino
 - **Translated Summaries**
