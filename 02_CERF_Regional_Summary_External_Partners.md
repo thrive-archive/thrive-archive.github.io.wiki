@@ -55,14 +55,14 @@
 - [IE Regional Plan - BoS+WDB  Signed-.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/Existing%20Regional%20Plans%20for%20Comparison/IE%20Regional%20Plan%20-%20BoS%2BWDB%20%20Signed-.pdf)
 - [AB-398-Report-Putting-California-on-the-High-Road-ADA-Final.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/Existing%20Regional%20Plans%20for%20Comparison/AB-398-Report-Putting-California-on-the-High-Road-ADA-Final.pdf)
 ### SWOT Analysis
-- State-Of-The-Region-2023-Final-Print.pdf
+- [State-Of-The-Region-2023-Final-Print.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/SWOT%20Analysis/State-Of-The-Region-2023-Final-Print.pdf)
 - 5. CERF SFP_Requirements_SWOT Analysis
-- 2023 06 05 SWOT Analysis Inland Empire High Roads Transition Collaborative.docx
-- 2023 HazardReport_Riverside County_v2_Final.pdf
-- 2023 HazardReport_San Bernardino County_v2_Final.pdf
-- ACS Economic Data DP1Y2021.DP03-2023-06-06T170845.xlsx
-- ACS Health Insurance ACSST1Y2021.S2701-2023-06-07T004351.xlsx
-- ACS Social Data DP1Y2021.DP02-2023-06-06T201848.xlsx
+- [2023 06 05 SWOT Analysis Inland Empire High Roads Transition Collaborative.docx](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/SWOT%20Analysis/2023%2006%2005%20SWOT%20Analysis%20Inland%20Empire%20High%20Roads%20Transition%20Collaborative.docx)
+- [2023 HazardReport_Riverside County_v2_Final.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/SWOT%20Analysis/2023%20HazardReport_Riverside%20County_v2_Final.pdf)
+- [2023 HazardReport_San Bernardino County_v2_Final.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/SWOT%20Analysis/2023%20HazardReport_San%20Bernardino%20County_v2_Final.pdf)
+- [ACS Economic Data DP1Y2021.DP03-2023-06-06T170845.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/SWOT%20Analysis/ACS%20Economic%20Data%20DP1Y2021.DP03-2023-06-06T170845.xlsx)
+- [ACS Health Insurance ACSST1Y2021.S2701-2023-06-07T004351.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/SWOT%20Analysis/ACS%20Health%20Insurance%20ACSST1Y2021.S2701-2023-06-07T004351.xlsx)
+- [ACS Social Data DP1Y2021.DP02-2023-06-06T201848.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/SWOT%20Analysis/ACS%20Social%20Data%20DP1Y2021.DP02-2023-06-06T201848.xlsx)
 ### Old SFP Requirements
 - CERF SFP_Requirements_Data 1
 - CERF SFP_Requirements_Stakeholder Mapping
@@ -70,7 +70,7 @@
 - 2. CERF SFP_Requirements_Regional Summary
 ### 2024 Workplan and Strategy Materials
 - **April Strategy Summaries**
-    - CJF strategy summaries.pdf
+    - [CJF strategy summaries.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/02-cerf-regional-summary-external-partners/3.%20Project%20Management/2024%20Workplan%20and%20Strategy%20Materials/April%20Strategy%20Summaries/CJF%20strategy%20summaries.pdf)
     - CJF strategy summaries handout
              
 ## 4. SRT Meeting Summaries & Analyses
