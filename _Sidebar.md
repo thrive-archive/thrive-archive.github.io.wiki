@@ -43,6 +43,7 @@
 
 ### 05. [**Extraneous Research Materials**](https://github.com/thrive-archive/thrive-archive.github.io/wiki/05_Extraneous_Research_Materials)
 - [Outreach Events](https://github.com/thrive-archive/thrive-archive.github.io/wiki/05_Extraneous_Research_Materials#outreach-events)
+  - [Strategy Walk 2024-08-01](https://github.com/thrive-archive/thrive-archive.github.io/wiki/05_Extraneous_Research_Materials#strategy-walk-2024-08-01)
   - [Union Focus Groups](https://github.com/thrive-archive/thrive-archive.github.io/wiki/05_Extraneous_Research_Materials#union-focus-groups)
 
 ### 06. [**Final Research Report**](https://github.com/thrive-archive/thrive-archive.github.io/wiki/06_Final_Research_Report)
