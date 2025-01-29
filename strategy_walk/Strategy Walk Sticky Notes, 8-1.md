@@ -1,4 +1,4 @@
-# Strategy Walk Post-It Notes, 8-1-2024
+# Strategy Walk Sticky Notes, 8-1-2024
 
 *Click on the title of each section to view photos of the sticky notes from the strategy walk.*
 
