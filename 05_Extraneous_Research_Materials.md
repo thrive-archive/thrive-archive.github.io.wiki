@@ -1,12 +1,25 @@
 # Extraneous Research Materials
 
 ## Outreach Events
-- [Strategy Walk Post-It Notes, 8_1.xlsx](https://github.com/thrive-archive/thrive-archive.github.io/blob/27d4ac08c01ff7e470f540397099301f65653d39/05-extraneous-research-materials/Outreach%20Events/Strategy_Walk_Post-It_Notes%2C_8_1.xlsx)
 - [Thrive Barriers and Solutions, Childcare Regional Coalition.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/27d4ac08c01ff7e470f540397099301f65653d39/05-extraneous-research-materials/Outreach%20Events/Thrive_Barriers_and_Solutions%2C_Childcare_Regional_Coalition.pdf)
 - [African American Family Wellness Group, Thrive SB -Barriers and Solutions.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/27d4ac08c01ff7e470f540397099301f65653d39/05-extraneous-research-materials/Outreach%20Events/African_American_Family_Wellness_Group%2C_Thrive.pdf)
 - [Thrive -Community, Arts & Engagement.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/27d4ac08c01ff7e470f540397099301f65653d39/05-extraneous-research-materials/Outreach%20Events/Thrive_-_Community%2C_Arts_%26_Engagement.pdf)
 
 ### Strategy Walk 2024-08-01
+- **[Strategy Walk Sticky Notes, 8-1-2024](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Strategy-Walk-Sticky-Notes,-8-1)**
+    - [Building Social and Cultural Capital](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Strategy-Walk-Sticky-Notes,-8-1#social-cultural-capital)
+    - [Entrepreneurial Ecosystem](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Strategy-Walk-Sticky-Notes,-8-1#entrepreneurial)
+    - [Clean Economy Adoption](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Strategy-Walk-Sticky-Notes,-8-1#adoption)
+    - [Clean Economy Innovation](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Strategy-Walk-Sticky-Notes,-8-1#innovation)
+    - [Cybersecurity](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Strategy-Walk-Sticky-Notes,-8-1#cyber)
+    - [Advanced Manufacturing](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Strategy-Walk-Sticky-Notes,-8-1#adv-man)
+    - [Theory of Change](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Strategy-Walk-Sticky-Notes,-8-1#toc)
+    - [Access to Pathways into Quality Jobs](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Strategy-Walk-Sticky-Notes,-8-1#quality-jobs)
+    - [Pathways to Careers](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Strategy-Walk-Sticky-Notes,-8-1#pathways)
+    - [Access to Childcare](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Strategy-Walk-Sticky-Notes,-8-1#childcare)
+    - [Access to Transportation](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Strategy-Walk-Sticky-Notes,-8-1#transpo)
+    - [Access to Technology](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Strategy-Walk-Sticky-Notes,-8-1#tech)
+    - [Employer Investments into Housing](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Strategy-Walk-Sticky-Notes,-8-1#housing)
 
 ### Union Focus Groups
 - **Transcripts**
