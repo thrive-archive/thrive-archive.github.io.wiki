@@ -9,9 +9,9 @@
 
 [Event Coordination](#coordination)
 
-[Outreach Event Sample Email Template	2](#heading=)
+[Outreach Event Sample Email Template](#outreach)
 
-[Listening Session or Focus Group Email Template	2](#heading=)
+[Listening Session or Focus Group Email Template](#heading=)
 
 [Proof of Nonprofit Status for Reduced or Free Booth Space at Events	3](#proof-of-nonprofit-status-for-reduced-or-free-booth-space-at-events)
 
@@ -61,7 +61,7 @@ After identifying an event, you will need to register to participate. Some event
 
 In addition to tabling at an event, you might also decide to host your own listening session or focus group. Please see below for email templates for these two scenarios.
 
-#### *Outreach Event Sample Email Template*
+#### <a name="outreach">*Outreach Event Sample Email Template*
 
 (Feel free to modify as needed)
 
