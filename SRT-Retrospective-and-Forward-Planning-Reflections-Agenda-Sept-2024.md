@@ -14,7 +14,7 @@ September 2024 SRT Meeting
 
 [Audience](#audience)
 
-[When/Where](#where)
+[When/Where](#when)
 
 [Facilitators](#facilitator)
 
