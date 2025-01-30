@@ -92,7 +92,7 @@ The purpose of this facilitated session is to give our SRT backbone organization
 
 # <a name="detailed">Detailed Facilitation Plan
 
-## Purpose {#purpose}
+## Purpose
 
 The Thrive Inland SoCal community is pivoting from developing a Regional Economic Plan (REP) to co-creating a plan to support our REP during Phase 3\. Phase 3 will focus on:
 
