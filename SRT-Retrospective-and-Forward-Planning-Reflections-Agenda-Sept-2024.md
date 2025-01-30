@@ -2,11 +2,11 @@
 
 September 2024 SRT Meeting 
 
-[**Email language for SRTs to use in their agenda/communication with SRT members	1**](#email-language-for-srts-to-use-in-their-agenda/communication-with-srt-members)
+[**Email language for SRTs to use in their agenda/communication with SRT members**](#srt)
 
-[**Facilitation Plan	2**](#detailed-facilitation-plan)
+[**Facilitation Plan**](#plan)
 
-[Purpose	2](#purpose)
+[Purpose](#purpose)
 
 [Time allotment at meeting	3](#time-allotment-at-meeting)
 
@@ -28,7 +28,7 @@ September 2024 SRT Meeting
 
 [5-10 min: Prioritize key themes	9](#5-10-min:-prioritize-key-themes)
 
-# Email language for SRTs to use in their agenda/communication with SRT members {#email-language-for-srts-to-use-in-their-agenda/communication-with-srt-members}
+# <a name="srt">Email language for SRTs to use in their agenda/communication with SRT members 
 
 Here is some language you can use. Please feel free to alter to suit your voice and SRT, and use the highlighted sections to insert your SRT’s details.
 
@@ -90,7 +90,7 @@ The purpose of this facilitated session is to give our SRT backbone organization
 
 # 
 
-# Detailed Facilitation Plan {#detailed-facilitation-plan}
+# <a name="detailed">Detailed Facilitation Plan
 
 ## Purpose {#purpose}
 
