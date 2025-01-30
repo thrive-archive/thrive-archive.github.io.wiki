@@ -40,7 +40,7 @@
 
 You can search events by using Google, Facebook events, Eventbrite, local newspapers, city event calendars, chamber of commerce calendars, local community-based organization (CBO) calendars/newsletters, etc.
 
-## <a name="Events">*Examples of Events* 
+## <a name="events">*Examples of Events* 
 
 These can include, but not be limited to:
 
