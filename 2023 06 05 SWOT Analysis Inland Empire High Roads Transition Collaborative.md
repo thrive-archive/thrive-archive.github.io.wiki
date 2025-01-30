@@ -100,6 +100,7 @@ Source: American Community Survey 2021
       * Note that Government and, in particular Local Government, shed jobs. 
 
 ![pie chart showing employment status for ages 16 and older. civilian labor force, 38%. employed, 35%. not in labor force, 24%. unemployed, 3%. armed forces, 0%](https://github.com/thrive-archive/thrive-archive.github.io/blob/fb28387b310209dfc7e63d96f0ecef5039e48ed3/02-cerf-regional-summary-external-partners/3.%20Project%20Management/SWOT%20Analysis/2023-swot-emp-status.png)
+
 Source: American Community Survey, 2021
 
 * Chance of Recession  
@@ -144,7 +145,7 @@ Source: American Community Survey, 2021
 Source: American Community Survey, 2019
 
 *  Age distribution  
-  * 
+
 
 ## Political Factors. {#political-factors.}
 
