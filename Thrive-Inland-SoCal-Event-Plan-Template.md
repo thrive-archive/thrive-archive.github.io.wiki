@@ -7,9 +7,9 @@
 
 **[Event Details and Staffing](#staffing)**
 
-[**Agenda	5**](#agenda)
+[**Agenda**](#agenda)
 
-[**Run of Show	6**](#run-of-show)
+[**Run of Show**](#run)
 
 [**Community Insights Collection	6**](#community-insights-collection)
 
@@ -122,13 +122,13 @@ Hello\! You are invited…
 
 **Participant walk-in policy, if needed:**
 
-# **Agenda** {#agenda}
+# <a name="agenda">**Agenda**
 
 | Time | Agenda Item | Speaker |
 | :---- | :---- | :---- |
 |  |  |  |
 
-# **Run of Show** {#run-of-show}
+# <a name="run">**Run of Show**
 
 | Time | Activity | Assignment |
 | :---- | :---- | :---- |
