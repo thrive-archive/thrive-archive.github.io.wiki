@@ -4,21 +4,21 @@ September 2024 SRT Meeting
 
 [**Email language for SRTs to use in their agenda/communication with SRT members**](#srt)
 
-[**Facilitation Plan**](#plan)
+[**Facilitation Plan**](#detailed)
 
 [Purpose](#purpose)
 
-[Time allotment at meeting	3](#time-allotment-at-meeting)
+[Time allotment at meeting](#time)
 
-[Materials	3](#materials)
+[Materials](#materials)
 
-[Audience	3](#audience)
+[Audience](#audience)
 
-[When/Where	3](#when/where)
+[When/Where](#where)
 
-[Facilitators	3](#facilitators)
+[Facilitators](#facilitator)
 
-[**Agenda	4**](#agenda)
+[**Agenda**](#agenda)
 
 [5 min: Introduction to purpose and desired outcome from session	4](#5-min:-introduction-to-purpose-and-desired-outcome-from-session)
 
@@ -102,15 +102,15 @@ The Thrive Inland SoCal community is pivoting from developing a Regional Economi
 
 The purpose of this facilitated session is to give our SRT backbone organizations, chairs, and members time and voice to reflect on collective work we have conducted over the past year – and to think forward about the SRT and broader Thrive structures, practices, and participants needed to make the Thrive Inland SoCal community successful in supporting our REP.
 
-## Time allotment at meeting {#time-allotment-at-meeting}
+## <a name="time">Time allotment at meeting
 
 30-45 minute session. For 30 minute sessions, ask fewer follow-up questions than in 45 minute sessions. 
 
-## Materials {#materials}
+## <a name="materials">Materials
 
 If in person, whiteboard or easel sticky notes, markers, handouts, food and drinks. If online, virtual whiteboard (Jamboard), slides of visual aids. (Retrospective work: If feasible, consider green sticklies for notes on successes and yellow stickies for recommendations for future work i.e. what worked well and what might be more effective in future.)
 
-## Audience {#audience}
+## <a name="audience">Audience
 
 SRT backbone organization representatives, SRT chair, SRT members that have been involved for at least 6 months. 
 
@@ -118,11 +118,11 @@ SRT backbone organization representatives, SRT chair, SRT members that have been
 * For individuals who have been part of SRT work for at least six months, please participate in both retrospective and forward thinking work.  
 * For individuals new to SRTs, please participate in forward thinking work.
 
-## When/Where {#when/where}
+##<a name="when"> When/Where
 
 Mid- to end- of September 2024\.  Each SRT can host in person or online discussion.
 
-## Facilitators {#facilitators}
+## <a name="facilitator">Facilitators
 
 - West End SB \- in person  
   - Lead facilitator: Carolyn  
@@ -144,7 +144,7 @@ Mid- to end- of September 2024\.  Each SRT can host in person or online discussi
   - Note taker:   
 - Coachella \- email for responses, no meeting
 
-# Agenda {#agenda}
+# <a name="agenda">Agenda
 
 ## 5 min: Introduction to purpose and desired outcome from session {#5-min:-introduction-to-purpose-and-desired-outcome-from-session}
 
