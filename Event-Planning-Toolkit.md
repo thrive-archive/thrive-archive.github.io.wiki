@@ -15,7 +15,7 @@
 
 [Proof of Nonprofit Status for Reduced or Free Booth Space at Events](#proof)
 
-[Certificate of Insurance (COI)	3](#certificate-of-insurance-\(coi\))
+[Certificate of Insurance (COI)	3](#certificate)
 
 [Outreach & Engagement Event Planning Notes	3](#outreach-&-engagement-event-planning-notes)
 
@@ -96,7 +96,7 @@ Thank you,
 * For some outreach events, the booth fee will be lower or waived if you are a nonprofit organization.  
 * The event producer may request proof of your organization’s nonprofit status.You may want to send your IRS Ruling Tax Exempt letter as proof.
 
-# **Certificate of Insurance (COI)** {#certificate-of-insurance-(coi)}
+# <a name="certificate">**Certificate of Insurance (COI)** 
 
 * If insurance documentation is requested by the event organizer, get details about the insurance requirements.  
 * Check with your organization’s operations team to access this information for the COI.
