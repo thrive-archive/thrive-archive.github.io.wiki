@@ -5,9 +5,9 @@
 
 [Researching Events and Presentation Opportunities](#opportunities)
 
-[Examples of Events	1](#examples-of-events)
+[Examples of Events](#events)
 
-[Event Coordination	2](#event-coordination)
+[Event Coordination](#event-coordination)
 
 [Outreach Event Sample Email Template	2](#heading=)
 
@@ -40,7 +40,7 @@
 
 You can search events by using Google, Facebook events, Eventbrite, local newspapers, city event calendars, chamber of commerce calendars, local community-based organization (CBO) calendars/newsletters, etc.
 
-## *Examples of Events* {#examples-of-events}
+## <a name="Events">*Examples of Events* 
 
 These can include, but not be limited to:
 
