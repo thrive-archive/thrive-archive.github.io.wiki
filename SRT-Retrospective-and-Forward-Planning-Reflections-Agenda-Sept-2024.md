@@ -4,9 +4,9 @@ September 2024 SRT Meeting
 
 [**Email language for SRTs to use in their agenda/communication with SRT members**](#srt)
 
-[**Facilitation Plan	2**](#detailed-facilitation-plan)
+[**Facilitation Plan**](#plan)
 
-[Purpose	2](#purpose)
+[Purpose](#purpose)
 
 [Time allotment at meeting	3](#time-allotment-at-meeting)
 
@@ -90,7 +90,7 @@ The purpose of this facilitated session is to give our SRT backbone organization
 
 # 
 
-# Detailed Facilitation Plan {#detailed-facilitation-plan}
+# <a name="detailed">Detailed Facilitation Plan
 
 ## Purpose {#purpose}
 
