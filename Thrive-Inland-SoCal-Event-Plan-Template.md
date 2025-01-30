@@ -11,9 +11,9 @@
 
 [**Run of Show**](#run)
 
-[**Community Insights Collection	6**](#community-insights-collection)
+[**Community Insights Collection**](#community)
 
-[**Event Supplies	8**](#event-supplies)
+[**Event Supplies**](#supplies)
 
 [**Gift Card Protocol	9**](#gift-card-protocol)
 
@@ -134,7 +134,7 @@ Hello\! You are invited…
 | :---- | :---- | :---- |
 |  | Set-Up Community Insights Collection  | Committee Members: CSE: Moderator(s): Volunteer(s): Catering Point of Contact:  |
 
-# **Community Insights Collection** {#community-insights-collection}
+# <a name="community">**Community Insights Collection**
 
 **Community Insights Collection Goals**
 
@@ -157,7 +157,7 @@ Hello\! You are invited…
 * Consent/Permission Form (English)  
 * Consent/Permission Form (Spanish)
 
-# **Event Supplies** {#event-supplies}
+# <a name="supplies">**Event Supplies**
 
 **Presentation Slide Deck Link**
 
