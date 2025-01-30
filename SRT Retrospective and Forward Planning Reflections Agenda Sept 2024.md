@@ -78,15 +78,15 @@ The purpose of this facilitated session is to give our SRT backbone organization
   - Purpose of this session  
   - Next Steps and use of findings from notes today
 
-- ## 10-15 min: Retrospective questions
+- 10-15 min: Retrospective questions
 
-  - ## The activity will include writing down short responses to a set of questions that focus on what worked well and suggestions for future work
+  - The activity will include writing down short responses to a set of questions that focus on what worked well and suggestions for future work
 
-- ## 10-15 min: Forward planning questions and next steps
+- 10-15 min: Forward planning questions and next steps
 
-  - ## While referencing core components of our regional economic development plan, the activity will include writing down short responses to a set of quick questions that focus on what successful regional plan execution looks like in the long and short term, and how we can best use Thrive SRT activities in next 2 years to help move towards the vision described in our regional plan.
+  - While referencing core components of our regional economic development plan, the activity will include writing down short responses to a set of quick questions that focus on what successful regional plan execution looks like in the long and short term, and how we can best use Thrive SRT activities in next 2 years to help move towards the vision described in our regional plan.
 
-- ## 5-10 min: Prioritize key themes
+- 5-10 min: Prioritize key themes
 
 # 
 
