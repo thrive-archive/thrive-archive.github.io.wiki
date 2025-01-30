@@ -11,9 +11,9 @@
 
 [Outreach Event Sample Email Template](#outreach)
 
-[Listening Session or Focus Group Email Template](#heading=)
+[Listening Session or Focus Group Email Template](#focus)
 
-[Proof of Nonprofit Status for Reduced or Free Booth Space at Events	3](#proof-of-nonprofit-status-for-reduced-or-free-booth-space-at-events)
+[Proof of Nonprofit Status for Reduced or Free Booth Space at Events](#proof)
 
 [Certificate of Insurance (COI)	3](#certificate-of-insurance-\(coi\))
 
@@ -75,7 +75,7 @@ Thank you,
 
 #### 
 
-#### *Listening Session or Focus Group Email Template*
+#### <a name="focus">*Listening Session or Focus Group Email Template*
 
 (Feel free to modify as needed; include/attach any flyer or additional information if available)
 
@@ -91,7 +91,7 @@ Thank you for your time and consideration.
 
 Thank you,
 
-# **Proof of Nonprofit Status for Reduced or Free Booth Space at Events** {#proof-of-nonprofit-status-for-reduced-or-free-booth-space-at-events}
+# <a name="proof">**Proof of Nonprofit Status for Reduced or Free Booth Space at Events**
 
 * For some outreach events, the booth fee will be lower or waived if you are a nonprofit organization.  
 * The event producer may request proof of your organization’s nonprofit status.You may want to send your IRS Ruling Tax Exempt letter as proof.
