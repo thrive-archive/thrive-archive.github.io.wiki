@@ -1,9 +1,9 @@
 **![][image1]**  
 **Event Planning Toolkit**
 
-[Identifying Inland SoCal Sub-Regional Table Targets	1](#identifying-inland-socal-sub-regional-table-targets)
+[Identifying Inland SoCal Sub-Regional Table Targets](#targets)
 
-[Researching Events and Presentation Opportunities	1](#researching-events-and-presentation-opportunities)
+[Researching Events and Presentation Opportunities]	(#researching-events-and-presentation-opportunities)
 
 [Examples of Events	1](#examples-of-events)
 
@@ -27,7 +27,7 @@
 
 [Event/Group Pictures	4](#event/group-pictures*)
 
-#  **Identifying Inland SoCal Sub-Regional Table Targets** {#identifying-inland-socal-sub-regional-table-targets}
+#  <a name="targets">**Identifying Inland SoCal Sub-Regional Table Targets** 
 
 * High Desert  
 * Coachella Valley/Morongo  
