@@ -7,7 +7,7 @@
 
 [Examples of Events](#events)
 
-[Event Coordination](#event-coordination)
+[Event Coordination](#coordination)
 
 [Outreach Event Sample Email Template	2](#heading=)
 
@@ -55,7 +55,7 @@ These can include, but not be limited to:
 
 **Note**: Bigger events do not necessarily equal big results. Smaller events often lead to higher quality of engagement. 
 
-## *Event Coordination* {#event-coordination}
+## <a name="Coordination">*Event Coordination*
 
 After identifying an event, you will need to register to participate. Some events have registration forms, or you may need to send an email to the contact person.  
 
