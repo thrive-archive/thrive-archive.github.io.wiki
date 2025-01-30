@@ -19,9 +19,9 @@
 
 [Outreach & Engagement Event Planning Notes](#engagement)
 
-[Event/Presentation Outreach Materials	3](#event/presentation-outreach-materials)
+[Event/Presentation Outreach Materials](#materials)
 
-[Key Performance Indicators (KPI) to Track for Reporting Purposes	4](#key-performance-indicators-\(kpi\)-to-track-for-reporting-purposes)
+[Key Performance Indicators (KPI) to Track for Reporting Purposes](#kpi)
 
 [Lessons Learned	4](#lessons-learned)
 
@@ -113,7 +113,7 @@ Thank you,
 * Any other pertinent information  
 * Number of attendees (entered after event or presentation)
 
-# **Event/Presentation Outreach Materials** {#event/presentation-outreach-materials}
+# <a name="materials">**Event/Presentation Outreach Materials**
 
 Make sure you have all materials needed for your event or presentation, such as:
 
@@ -129,7 +129,7 @@ Make sure you have all materials needed for your event or presentation, such as:
 * Charging and extension cords  
 * For presentations/listening sessions, list and identify a team to assist with gathering important information
 
-# **Key Performance Indicators (KPI) to Track for Reporting Purposes** {#key-performance-indicators-(kpi)-to-track-for-reporting-purposes}
+# <a name="kpi">**Key Performance Indicators (KPI) to Track for Reporting Purposes**
 
 * Number of attendees  
 * Number of individual conversations  
