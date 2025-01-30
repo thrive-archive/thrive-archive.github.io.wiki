@@ -5,7 +5,7 @@
 
 **Index**
 
-**[Event Details and Staffing	2](#event-details-and-staffing)**
+**[Event Details and Staffing](#staffing)**
 
 [**Agenda	5**](#agenda)
 
@@ -19,7 +19,7 @@
 
 [**Catering	10**](#catering)
 
-# **Event Details and Staffing** {#event-details-and-staffing}
+# <a name="staffing">**Event Details and Staffing**
 
 **Host Committee:**  
 **Event Goals:**  
