@@ -23,7 +23,7 @@
 
 [Key Performance Indicators (KPI) to Track for Reporting Purposes](#kpi)
 
-[Lessons Learned	4](#lessons-learned)
+[Lessons Learned](#lessons)
 
 [Event/Group Pictures	4](#event/group-pictures*)
 
@@ -137,7 +137,7 @@ Make sure you have all materials needed for your event or presentation, such as:
 * Number of flyers distributed  
 * Any other pertinent information
 
-# **Lessons Learned** {#lessons-learned}
+# <a name="lessons">**Lessons Learned** 
 
 Document successes and areas for improvement in a brief paragraph or with bullet points. This information can help your team or others learn from your experiences and facilitate the exchange of knowledge.
 
