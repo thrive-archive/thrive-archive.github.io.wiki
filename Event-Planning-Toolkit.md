@@ -15,9 +15,9 @@
 
 [Proof of Nonprofit Status for Reduced or Free Booth Space at Events](#proof)
 
-[Certificate of Insurance (COI)	3](#certificate)
+[Certificate of Insurance (COI)](#certificate)
 
-[Outreach & Engagement Event Planning Notes	3](#outreach-&-engagement-event-planning-notes)
+[Outreach & Engagement Event Planning Notes](#engagement)
 
 [Event/Presentation Outreach Materials	3](#event/presentation-outreach-materials)
 
@@ -101,7 +101,7 @@ Thank you,
 * If insurance documentation is requested by the event organizer, get details about the insurance requirements.  
 * Check with your organization’s operations team to access this information for the COI.
 
-# **Outreach & Engagement Event Planning Notes** {#outreach-&-engagement-event-planning-notes}
+# <a name="engagement">**Outreach & Engagement Event Planning Notes**
 
 [The CSE team has created planning documents](https://drive.google.com/drive/folders/1SupLjxr7BI0TgA5bDv2DtFDNxA3VIBjj?usp=drive_link) to assist with tracking the information below and preparing for any meetings or events. This will help with tracking your outreach activities for logistics and reporting purposes:
 
