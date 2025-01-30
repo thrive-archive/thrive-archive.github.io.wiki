@@ -25,7 +25,7 @@
 
 [Lessons Learned](#lessons)
 
-[Event/Group Pictures	4](#event/group-pictures*)
+[Event/Group Pictures](#group)
 
 #  <a name="targets">**Identifying Inland SoCal Sub-Regional Table Targets** 
 
@@ -141,7 +141,7 @@ Make sure you have all materials needed for your event or presentation, such as:
 
 Document successes and areas for improvement in a brief paragraph or with bullet points. This information can help your team or others learn from your experiences and facilitate the exchange of knowledge.
 
-# **Event/Group Pictures\*** {#event/group-pictures*}
+# <a name="group">**Event/Group Pictures\***
 
 After an event or presentation, please add any photos you took during the event and submit them with your regular activity report. Remember, a picture can help tell the story.
 
