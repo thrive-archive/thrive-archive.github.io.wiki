@@ -1,24 +1,24 @@
 SWOT Analysis Inland Empire High Roads Transition Collaborative (HRTC) June 5, 2023
 
-[Opportunities and Threats	1](#opportunities-and-threats)
+[Opportunities and Threats](#threats)
 
-[Ecological Factors	1](#ecological-factors)
+[Ecological Factors](#factors)
 
-[Social Factors	1](#social-factors)
+[Social Factors](#social)
 
-[Economic Factors.	2](#economic-factors.)
+[Economic Factors.](#economic)
 
-[Technological Factors.	3](#technological-factors.)
+[Technological Factors.](#techno)
 
-[Demographic Factors.	4](#demographic-factors.)
+[Demographic Factors.](#demoman)
 
-[Political Factors.	4](#political-factors.)
+[Political Factors.](#political)
 
-[References	5](#references)
+[References](#references)
 
-# Opportunities and Threats {#opportunities-and-threats}
+# <a name="threats">Opportunities and Threats
 
-## Ecological Factors  {#ecological-factors}
+## <a name="factors">Ecological Factors
 
 * Resource depletion and pollution  
   * Destruction of ecosystems  
@@ -41,7 +41,7 @@ SWOT Analysis Inland Empire High Roads Transition Collaborative (HRTC) June 5, 2
   * Climate Change  
   * Water scarcity
 
-## Social Factors {#social-factors}
+## <a name="social">Social Factors
 
 * Population growth,  
   * the economic gulf between developed, undeveloped, and developing markets  
@@ -68,8 +68,7 @@ Source: American Community Survey 2021
   * Attitudes towards Workforce diversity (and racial equity)  
   * Consumer confidence in business
 
-## Economic Factors. {#economic-factors.}
-
+## <a name="economic">Economic Factors.
 *  GDP  
   * Keil et al 2023 p. 21  
     * Calculating per capita income or per capita GDP for the Inland Empire and the other MSAs, our region sinks and sinks and sinks.   
@@ -108,7 +107,7 @@ Source: American Community Survey, 2021
     * The 2023 Economic Report for the State of the Region starts by looking at the possibility of the current expansion ending within the next 12 months, hence forecasting a recession.   
       * We are predicting a national U.S. recession within a year with a fairly high probability.
 
-## Technological Factors. {#technological-factors.}
+## <a name="techno">Technological Factors.
 
 * Increased transparency from the Internet  
   *  Digitalization  
@@ -127,7 +126,7 @@ Source: American Community Survey, 2021
       * free relative to our predictions in 2016\.   
       * As automation will not arrive in all industries at the same speed, high levels of concentration in some of these industries will increase the difficulty to manage adjustment processes in those industries, once they occur.
 
-## Demographic Factors. {#demographic-factors.}
+## <a name="demoman">Demographic Factors.
 
 *  Consumer confidence in business  
   *  Population size  
@@ -147,7 +146,7 @@ Source: American Community Survey, 2019
 *  Age distribution  
 
 
-## Political Factors. {#political-factors.}
+## <a name="political">Political Factors.
 
 * Regulation/Legislation  
   * Keil et al 2023 p. 18  
@@ -161,7 +160,7 @@ Source: American Community Survey, 2019
     * Refugees  
   * Global governance
 
-# References {#references}
+# <a name="references">References
 
 Keil, M.; Robert Kleinhenz, R.; Moenius, J.; & Lozano, F. (2023, April 3). T*he Inland Empire 2023: The State of the Region*.  Lowe Institute. Available from: [https://www.lowe-institute.org/wp-content/uploads/2023/04/State-Of-The-Region-2023-Final-Print.pdf](https://www.lowe-institute.org/wp-content/uploads/2023/04/State-Of-The-Region-2023-Final-Print.pdf)  
 Sirotnik, B.; Niesen, R.; Moran, R.; & Gómez-Arias, T. (2022, December) *IAR’S Inland Empire Report on Business*. The Institute of Applied Research Housed in CSUSB’s Jack H. Brown College of Business and Public Administration.  Available from [https://www.csusb.edu/sites/default/files/upload/file/ROB\_Dec2022final\_ADA.pdf](https://www.csusb.edu/sites/default/files/upload/file/ROB_Dec2022final_ADA.pdf)   
