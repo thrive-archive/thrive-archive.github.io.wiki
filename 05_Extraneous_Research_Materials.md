@@ -26,10 +26,6 @@
     - [Union Focus Group, SEIU 2015](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Union-Focus-Group,-SEIU-2015)
     - [Meeting Summary for Thrive Union Focus Group-ATU 1704](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Meeting-Summary-for-Thrive-Union-Focus-Group-ATU-1704)
 
-- **Zoom recordings**
-    - [GMT20240430-211226_Recording.m4a](https://github.com/thrive-archive/thrive-archive.github.io/blob/27d4ac08c01ff7e470f540397099301f65653d39/05-extraneous-research-materials/Outreach%20Events/Union%20Focus%20Groups/Zoom%20recordings/GMT20240430-211226_Recording.m4a)
-    - GMT20240415-180358_Recording_1600x1024.mp4
-
 - **Jamboards**
     - [Thrive Union Focus Group, ATU 1704, May 30th 4pm.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/27d4ac08c01ff7e470f540397099301f65653d39/05-extraneous-research-materials/Outreach%20Events/Union%20Focus%20Groups/Jamboards/Thrive_Union_Focus_Group%2C_ATU_1704%2C_May_30th_4pm.pdf)
     - [Thrive Union Focus Group, SEIU 2015, 6pm.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/27d4ac08c01ff7e470f540397099301f65653d39/05-extraneous-research-materials/Outreach%20Events/Union%20Focus%20Groups/Jamboards/Thrive_Union_Focus_Group%2C_SEIU_2015%2C_6pm.pdf)
