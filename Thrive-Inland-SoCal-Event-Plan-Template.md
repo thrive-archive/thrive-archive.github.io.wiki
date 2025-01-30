@@ -15,9 +15,9 @@
 
 [**Event Supplies**](#supplies)
 
-[**Gift Card Protocol	9**](#gift-card-protocol)
+[**Gift Card Protocol**](#gift)
 
-[**Catering	10**](#catering)
+[**Catering**](#catering)
 
 # <a name="staffing">**Event Details and Staffing**
 
@@ -199,7 +199,7 @@ Hello\! You are invited…
       - [ ]   
 - [ ] Easel
 
-# **Gift Card Protocol** {#gift-card-protocol}
+# <a name="gift">**Gift Card Protocol**
 
 **Link to Thrive Inland SoCal Gift Card Policy** 
 
@@ -215,7 +215,7 @@ Hello\! You are invited…
 
 **Link to Signature Survey or Spreadsheet for State**
 
-# **Catering** {#catering}
+# <a name="catering">**Catering**
 
 **Thrive Point of Contact/Catering Organizer:** 
 
