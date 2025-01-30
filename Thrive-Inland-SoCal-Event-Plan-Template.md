@@ -5,21 +5,21 @@
 
 **Index**
 
-**[Event Details and Staffing	2](#event-details-and-staffing)**
+**[Event Details and Staffing](#staffing)**
 
-[**Agenda	5**](#agenda)
+[**Agenda**](#agenda)
 
-[**Run of Show	6**](#run-of-show)
+[**Run of Show**](#run)
 
-[**Community Insights Collection	6**](#community-insights-collection)
+[**Community Insights Collection**](#community)
 
-[**Event Supplies	8**](#event-supplies)
+[**Event Supplies**](#supplies)
 
 [**Gift Card Protocol	9**](#gift-card-protocol)
 
 [**Catering	10**](#catering)
 
-# **Event Details and Staffing** {#event-details-and-staffing}
+# <a name="staffing">**Event Details and Staffing**
 
 **Host Committee:**  
 **Event Goals:**  
@@ -122,19 +122,19 @@ Hello\! You are invited…
 
 **Participant walk-in policy, if needed:**
 
-# **Agenda** {#agenda}
+# <a name="agenda">**Agenda**
 
 | Time | Agenda Item | Speaker |
 | :---- | :---- | :---- |
 |  |  |  |
 
-# **Run of Show** {#run-of-show}
+# <a name="run">**Run of Show**
 
 | Time | Activity | Assignment |
 | :---- | :---- | :---- |
 |  | Set-Up Community Insights Collection  | Committee Members: CSE: Moderator(s): Volunteer(s): Catering Point of Contact:  |
 
-# **Community Insights Collection** {#community-insights-collection}
+# <a name="community">**Community Insights Collection**
 
 **Community Insights Collection Goals**
 
@@ -157,7 +157,7 @@ Hello\! You are invited…
 * Consent/Permission Form (English)  
 * Consent/Permission Form (Spanish)
 
-# **Event Supplies** {#event-supplies}
+# <a name="supplies">**Event Supplies**
 
 **Presentation Slide Deck Link**
 

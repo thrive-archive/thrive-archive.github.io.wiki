@@ -11,21 +11,21 @@
 
 [Outreach Event Sample Email Template](#outreach)
 
-[Listening Session or Focus Group Email Template](#heading=)
+[Listening Session or Focus Group Email Template](#focus)
 
-[Proof of Nonprofit Status for Reduced or Free Booth Space at Events	3](#proof-of-nonprofit-status-for-reduced-or-free-booth-space-at-events)
+[Proof of Nonprofit Status for Reduced or Free Booth Space at Events](#proof)
 
-[Certificate of Insurance (COI)	3](#certificate-of-insurance-\(coi\))
+[Certificate of Insurance (COI)](#certificate)
 
-[Outreach & Engagement Event Planning Notes	3](#outreach-&-engagement-event-planning-notes)
+[Outreach & Engagement Event Planning Notes](#engagement)
 
-[Event/Presentation Outreach Materials	3](#event/presentation-outreach-materials)
+[Event/Presentation Outreach Materials](#materials)
 
-[Key Performance Indicators (KPI) to Track for Reporting Purposes	4](#key-performance-indicators-\(kpi\)-to-track-for-reporting-purposes)
+[Key Performance Indicators (KPI) to Track for Reporting Purposes](#kpi)
 
-[Lessons Learned	4](#lessons-learned)
+[Lessons Learned](#lessons)
 
-[Event/Group Pictures	4](#event/group-pictures*)
+[Event/Group Pictures](#group)
 
 #  <a name="targets">**Identifying Inland SoCal Sub-Regional Table Targets** 
 
@@ -75,7 +75,7 @@ Thank you,
 
 #### 
 
-#### *Listening Session or Focus Group Email Template*
+#### <a name="focus">*Listening Session or Focus Group Email Template*
 
 (Feel free to modify as needed; include/attach any flyer or additional information if available)
 
@@ -91,17 +91,17 @@ Thank you for your time and consideration.
 
 Thank you,
 
-# **Proof of Nonprofit Status for Reduced or Free Booth Space at Events** {#proof-of-nonprofit-status-for-reduced-or-free-booth-space-at-events}
+# <a name="proof">**Proof of Nonprofit Status for Reduced or Free Booth Space at Events**
 
 * For some outreach events, the booth fee will be lower or waived if you are a nonprofit organization.  
 * The event producer may request proof of your organization’s nonprofit status.You may want to send your IRS Ruling Tax Exempt letter as proof.
 
-# **Certificate of Insurance (COI)** {#certificate-of-insurance-(coi)}
+# <a name="certificate">**Certificate of Insurance (COI)** 
 
 * If insurance documentation is requested by the event organizer, get details about the insurance requirements.  
 * Check with your organization’s operations team to access this information for the COI.
 
-# **Outreach & Engagement Event Planning Notes** {#outreach-&-engagement-event-planning-notes}
+# <a name="engagement">**Outreach & Engagement Event Planning Notes**
 
 [The CSE team has created planning documents](https://drive.google.com/drive/folders/1SupLjxr7BI0TgA5bDv2DtFDNxA3VIBjj?usp=drive_link) to assist with tracking the information below and preparing for any meetings or events. This will help with tracking your outreach activities for logistics and reporting purposes:
 
@@ -113,7 +113,7 @@ Thank you,
 * Any other pertinent information  
 * Number of attendees (entered after event or presentation)
 
-# **Event/Presentation Outreach Materials** {#event/presentation-outreach-materials}
+# <a name="materials">**Event/Presentation Outreach Materials**
 
 Make sure you have all materials needed for your event or presentation, such as:
 
@@ -129,7 +129,7 @@ Make sure you have all materials needed for your event or presentation, such as:
 * Charging and extension cords  
 * For presentations/listening sessions, list and identify a team to assist with gathering important information
 
-# **Key Performance Indicators (KPI) to Track for Reporting Purposes** {#key-performance-indicators-(kpi)-to-track-for-reporting-purposes}
+# <a name="kpi">**Key Performance Indicators (KPI) to Track for Reporting Purposes**
 
 * Number of attendees  
 * Number of individual conversations  
@@ -137,11 +137,11 @@ Make sure you have all materials needed for your event or presentation, such as:
 * Number of flyers distributed  
 * Any other pertinent information
 
-# **Lessons Learned** {#lessons-learned}
+# <a name="lessons">**Lessons Learned** 
 
 Document successes and areas for improvement in a brief paragraph or with bullet points. This information can help your team or others learn from your experiences and facilitate the exchange of knowledge.
 
-# **Event/Group Pictures\*** {#event/group-pictures*}
+# <a name="group">**Event/Group Pictures\***
 
 After an event or presentation, please add any photos you took during the event and submit them with your regular activity report. Remember, a picture can help tell the story.
 
