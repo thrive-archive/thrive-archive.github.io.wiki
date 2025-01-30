@@ -3,7 +3,7 @@
 
 [Identifying Inland SoCal Sub-Regional Table Targets](#targets)
 
-[Researching Events and Presentation Opportunities]	(#researching-events-and-presentation-opportunities)
+[Researching Events and Presentation Opportunities](#opportunities)
 
 [Examples of Events	1](#examples-of-events)
 
@@ -36,7 +36,7 @@
 * Southwest Riverside  
 * Western San Bernardino
 
-## *Researching Events and Presentation Opportunities* {#researching-events-and-presentation-opportunities}
+## <a name="opportunities">*Researching Events and Presentation Opportunities*
 
 You can search events by using Google, Facebook events, Eventbrite, local newspapers, city event calendars, chamber of commerce calendars, local community-based organization (CBO) calendars/newsletters, etc.
 
