@@ -34,7 +34,7 @@
 ### Project Management
 - [CSE-SRT Coordination Intro.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Project%20Management/CSE-SRT%20Coordination%20Intro.pdf)
 - [CSE Methodology Document](https://github.com/thrive-archive/thrive-archive.github.io/wiki/CSE-Methodology-Document)
-- [Copy of CSE Methodology Document.pdf](https://github.com/thrive-archive/thrive-archive.github.io/blob/3a7bf2c0c0cc7bd4918d23d279c5a5173d8acb46/01-community-insights-srt-materials/Community%20Insights%20and%20Outreach/Project%20Management/Copy%20of%20CSE%20Methodology%20Document.pdf)
+- [Copy of CSE Methodology Document](https://github.com/thrive-archive/thrive-archive.github.io/wiki/Copy-of-CSE-Methodology-Document)
 
 ### Insights - Coachella Valley Morongo Basin
 - **Summary**

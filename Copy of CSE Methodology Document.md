@@ -109,7 +109,7 @@ Key activities:
 
 **Figure \#: Thrive Inland SoCal Outreach and Engagement Roles and Responsibilities**
 
-**Note: the above figure is not included in the document**
+*Note: the above figure is not included in the document*
 
 **Figure \#: CSE Roles & Lines of Communication**  
 
