@@ -1,6 +1,6 @@
 ![Thrive Inland SoCal logo](https://github.com/thrive-archive/thrive-archive.github.io/blob/a69704b4321b8dea16247abc83eff2cce80ff025/thrive_inland_socal_logo_full_color_rgb_180px_w_72ppi.png)
 
-# Thrive Inland SoCal Subregional Table Retrospective \- September 2024**
+# Thrive Inland SoCal Subregional Table Retrospective \- September 2024
 
 ## Purpose
 
@@ -93,13 +93,13 @@ The purpose of this facilitated session is to give our SRT backbone organization
 
 ------
 
- **QUALITY JOB CREATION INDUSTRY STRATEGIES** 
+## QUALITY JOB CREATION INDUSTRY STRATEGIES
 
 - **Clean economy innovation & adoption**   
 - **Advanced manufacturing**   
 - **Cybersecurity**
   
-**QUALITY JOB ACCESS STRATEGIES** 
+## QUALITY JOB ACCESS STRATEGIES
 
 - **Robust regional education and workforce training ecosystem**  
 - **Pathways to quality jobs in:**   
@@ -108,7 +108,7 @@ The purpose of this facilitated session is to give our SRT backbone organization
   * **Information technology (IT)**  
   * **Management careers** 
 
-**ECONOMIC MOBILITY & WEALTH-BUILDING STRATEGIES** 
+## ECONOMIC MOBILITY & WEALTH-BUILDING STRATEGIES
 
 - **Entrepreneurial ecosystem for high-growth startups and main street businesses**   
 - **Access to:**   
