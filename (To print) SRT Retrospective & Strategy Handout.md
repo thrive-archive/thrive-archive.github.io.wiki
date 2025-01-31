@@ -1,8 +1,8 @@
+![Thrive Inland SoCal logo](https://github.com/thrive-archive/thrive-archive.github.io/blob/a69704b4321b8dea16247abc83eff2cce80ff025/thrive_inland_socal_logo_full_color_rgb_180px_w_72ppi.png)
 
+# Thrive Inland SoCal Subregional Table Retrospective \- September 2024**
 
-**Thrive Inland SoCal Subregional Table Retrospective \- September 2024**
-
-**Purpose**
+## Purpose
 
 The Thrive Inland SoCal community is pivoting from developing a Regional Economic Plan (REP) to co-creating a plan to support our REP during Phase 3\. Phase 3 will focus on:
 
@@ -12,7 +12,7 @@ The Thrive Inland SoCal community is pivoting from developing a Regional Economi
 
 The purpose of this facilitated session is to give our SRT backbone organizations, chairs, and members time and voice to reflect on collective work we have conducted over the past year – and to think forward about the SRT and broader Thrive structures, practices, and participants needed to make the Thrive Inland SoCal community successful in supporting our REP.
 
-**Agenda**
+## Agenda
 
 | 5 minutes \- Overview & Introduction | Introduction to Phase 3 & purpose of this session Remember community agreements and inclusive planning processes Introduce Claremont Evaluation Center representatives who will be developing logic model and evaluation plan for Thrive Inland SoCal Next steps and use of findings from notes today |
 | :---- | :---- |
@@ -91,13 +91,13 @@ The purpose of this facilitated session is to give our SRT backbone organization
 * Support policy for and expand government- subsidized child care and training for childcare professionals  
 * Encourage employers to support affordable housing assistance programs, zoning and building near transit hubs
 
+------
+
  **QUALITY JOB CREATION INDUSTRY STRATEGIES** 
 
 - **Clean economy innovation & adoption**   
 - **Advanced manufacturing**   
 - **Cybersecurity**
-
-
   
 **QUALITY JOB ACCESS STRATEGIES** 
 
