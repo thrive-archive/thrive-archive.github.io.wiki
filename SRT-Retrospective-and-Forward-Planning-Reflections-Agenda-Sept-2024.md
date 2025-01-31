@@ -6,29 +6,29 @@ September 2024 SRT Meeting
 
 [**Facilitation Plan**](#detailed)
 
-[Purpose](#purpose)
+- [Purpose](#purpose)
 
-[Time allotment at meeting](#time)
+- [Time allotment at meeting](#time)
 
-[Materials](#materials)
+- [Materials](#materials)
 
-[Audience](#audience)
+- [Audience](#audience)
 
-[When/Where](#when)
+- [When/Where](#when)
 
-[Facilitators](#facilitator)
+- [Facilitators](#facilitator)
 
 [**Agenda**](#agenda)
 
-[5 min: Introduction to purpose and desired outcome from session	4](#5-min:-introduction-to-purpose-and-desired-outcome-from-session)
+- [5 min: Introduction to purpose and desired outcome from session](#desired-outcome)
 
-[10-15 min: Retrospective questions	5](#10-15-min:-retrospective-questions)
+- [10-15 min: Retrospective questions](#retrospective)
 
-[10-15 min: Forward planning questions and next steps	7](#10-15-min:-forward-planning-questions-and-next-steps)
+- [10-15 min: Forward planning questions and next steps](#forward-planning)
 
-[5-10 min: Prioritize key themes	9](#5-10-min:-prioritize-key-themes)
+- [5-10 min: Prioritize key themes](#prioritize)
 
-# <a name="srt">Email language for SRTs to use in their agenda/communication with SRT members 
+## <a name="srt">Email language for SRTs to use in their agenda/communication with SRT members 
 
 Here is some language you can use. Please feel free to alter to suit your voice and SRT, and use the highlighted sections to insert your SRT’s details.
 
@@ -51,9 +51,9 @@ Here is some language you can use. Please feel free to alter to suit your voice 
 
 # 
 
-# High-Level Overview of Facilitation Plan 
+## High-Level Overview of Facilitation Plan 
 
-## Purpose
+### Purpose
 
 The Thrive Inland SoCal community is pivoting from developing a Regional Economic Plan (REP) to co-creating a plan to support our REP during Phase 3\. Phase 3 will focus on:
 
@@ -63,13 +63,13 @@ The Thrive Inland SoCal community is pivoting from developing a Regional Economi
 
 The purpose of this facilitated session is to give our SRT backbone organizations, chairs, and members time and voice to reflect on collective work we have conducted over the past year – and to think forward about the SRT and broader Thrive structures, practices, and participants needed to make the Thrive Inland SoCal community successful in supporting our REP.
 
-## Logistics
+### Logistics
 
 * Time allotment at meeting: 30-45 minutes.   
 * Audience: SRT backbone organization representatives, SRT chair, SRT members that have been involved for at least 6 months.  
 * Materials: CSE will coordinate with SRT backbone org. In person \- will use whiteboard or easel sticky notes, markers, handouts. Online \- will use Jamboard. 
 
-## Agenda
+### Agenda
 
 - 5 min overview  
   - Introduction to Phase 3  
@@ -90,9 +90,9 @@ The purpose of this facilitated session is to give our SRT backbone organization
 
 # 
 
-# <a name="detailed">Detailed Facilitation Plan
+## <a name="detailed">Detailed Facilitation Plan
 
-## Purpose
+### <a name="purpose">Purpose
 
 The Thrive Inland SoCal community is pivoting from developing a Regional Economic Plan (REP) to co-creating a plan to support our REP during Phase 3\. Phase 3 will focus on:
 
@@ -102,15 +102,15 @@ The Thrive Inland SoCal community is pivoting from developing a Regional Economi
 
 The purpose of this facilitated session is to give our SRT backbone organizations, chairs, and members time and voice to reflect on collective work we have conducted over the past year – and to think forward about the SRT and broader Thrive structures, practices, and participants needed to make the Thrive Inland SoCal community successful in supporting our REP.
 
-## <a name="time">Time allotment at meeting
+### <a name="time">Time allotment at meeting
 
 30-45 minute session. For 30 minute sessions, ask fewer follow-up questions than in 45 minute sessions. 
 
-## <a name="materials">Materials
+### <a name="materials">Materials
 
 If in person, whiteboard or easel sticky notes, markers, handouts, food and drinks. If online, virtual whiteboard (Jamboard), slides of visual aids. (Retrospective work: If feasible, consider green sticklies for notes on successes and yellow stickies for recommendations for future work i.e. what worked well and what might be more effective in future.)
 
-## <a name="audience">Audience
+### <a name="audience">Audience
 
 SRT backbone organization representatives, SRT chair, SRT members that have been involved for at least 6 months. 
 
@@ -118,11 +118,11 @@ SRT backbone organization representatives, SRT chair, SRT members that have been
 * For individuals who have been part of SRT work for at least six months, please participate in both retrospective and forward thinking work.  
 * For individuals new to SRTs, please participate in forward thinking work.
 
-##<a name="when"> When/Where
+### <a name="when">When/Where
 
 Mid- to end- of September 2024\.  Each SRT can host in person or online discussion.
 
-## <a name="facilitator">Facilitators
+### <a name="facilitator">Facilitators
 
 - West End SB \- in person  
   - Lead facilitator: Carolyn  
@@ -144,9 +144,9 @@ Mid- to end- of September 2024\.  Each SRT can host in person or online discussi
   - Note taker:   
 - Coachella \- email for responses, no meeting
 
-# <a name="agenda">Agenda
+## <a name="agenda">Agenda
 
-## 5 min: Introduction to purpose and desired outcome from session {#5-min:-introduction-to-purpose-and-desired-outcome-from-session}
+### <a name="desired-outcome">5 min: Introduction to purpose and desired outcome from session
 
 - Introduction to Phase 3  
   - Enacting our Regional Economic Plan (REP) strategies together  
@@ -182,7 +182,7 @@ Mid- to end- of September 2024\.  Each SRT can host in person or online discussi
 
 ## 
 
-## 10-15 min: Retrospective questions {#10-15-min:-retrospective-questions}
+### <a name="retrospective">10-15 min: Retrospective questions 
 
 **Context:** Consider the work that we have collectively engaged in over the past year. Assume you are advising the next inclusive economic development planning group on how to create a Regional Economic Plan (REP) with helpful input from community members, businesses, underrepresented populations, nonprofits, etc. 
 
@@ -219,7 +219,7 @@ Mid- to end- of September 2024\.  Each SRT can host in person or online discussi
    1. Now thinking collectively, if we could do it all again, what would we do differently?   
    2. In terms of collective impact, how were we collectively successful – what has shifted, what partnerships or organizations have connected, and/or what lessons have we learned about our region together?
 
-## 10-15 min: Forward planning questions and next steps {#10-15-min:-forward-planning-questions-and-next-steps}
+### <a name="forward-planning">10-15 min: Forward planning questions and next steps
 
 We are now shifting from creating a plan to supporting the plan. Consider the work ahead that is required to pursue our Regional Economic Plan (REP)  over the next few years. 
 
@@ -259,7 +259,7 @@ We are now shifting from creating a plan to supporting the plan. Consider the wo
       2. What is the next thing (a) you and(b)your org will do to contribute to enacting the REP?   
       3. What part of the plan will you commit to championing?
 
-## 5-10 min: Prioritize key themes {#5-10-min:-prioritize-key-themes}
+### <a name="prioritize">5-10 min: Prioritize key themes 
 
 We will now ask you to read through all of the forward planning recommendations provided by us all and rank your top 3 recommendations.
 
