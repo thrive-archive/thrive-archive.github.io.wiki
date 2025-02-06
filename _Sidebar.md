@@ -47,5 +47,3 @@
   - [Union Focus Groups](https://github.com/thrive-archive/thrive-archive.github.io/wiki/05_Extraneous_Research_Materials#union-focus-groups)
 
 ### 06. [**Final Research Report**](https://github.com/thrive-archive/thrive-archive.github.io/wiki/06_Final_Research_Report)
-
-### 08. [**Catalyst Fund**](https://github.com/thrive-archive/thrive-archive.github.io/wiki/08%E2%80%90catalyst)
